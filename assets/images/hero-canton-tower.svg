@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e172a"/>
+      <stop offset="32%" stop-color="#1d3557"/>
+      <stop offset="62%" stop-color="#5a344c"/>
+      <stop offset="82%" stop-color="#b94833"/>
+      <stop offset="100%" stop-color="#e39d47"/>
+    </linearGradient>
+    <radialGradient id="sunsetGlow" cx="68%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#ffd584" stop-opacity="0.72"/>
+      <stop offset="40%" stop-color="#e06f3e" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1d3557" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pearlWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#293450"/>
+      <stop offset="28%" stop-color="#1a263c"/>
+      <stop offset="70%" stop-color="#121a2b"/>
+      <stop offset="100%" stop-color="#0b101b"/>
+    </linearGradient>
+    <linearGradient id="towerGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe7a8"/>
+      <stop offset="30%" stop-color="#f5a264"/>
+      <stop offset="62%" stop-color="#d64a58"/>
+      <stop offset="100%" stop-color="#7c3663"/>
+    </linearGradient>
+    <linearGradient id="glassTower" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35527a"/>
+      <stop offset="50%" stop-color="#1f324d"/>
+      <stop offset="100%" stop-color="#121d2e"/>
+    </linearGradient>
+    <linearGradient id="bridgeGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d99a3e" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#ffe09e"/>
+      <stop offset="100%" stop-color="#d99a3e" stop-opacity="0.3"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8e3" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ffdfa0" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffdfa0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="waterBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <radialGradient id="kapokPetal" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e54d42"/>
+      <stop offset="65%" stop-color="#b92b27"/>
+      <stop offset="100%" stop-color="#761714"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="620" fill="url(#duskSky)"/>
+  <rect width="1600" height="620" fill="url(#sunsetGlow)"/>
+
+  <!-- Stars -->
+  <g fill="#fff8e8" opacity="0.72">
+    <circle cx="140" cy="78" r="1.6"/>
+    <circle cx="290" cy="130" r="1.2"/>
+    <circle cx="420" cy="60" r="1.5"/>
+    <circle cx="560" cy="140" r="1.1"/>
+    <circle cx="710" cy="84" r="1.4"/>
+    <circle cx="880" cy="112" r="1.3"/>
+    <circle cx="1010" cy="54" r="1.8"/>
+    <circle cx="1220" cy="96" r="1.2"/>
+    <circle cx="1390" cy="68" r="1.5"/>
+    <circle cx="1480" cy="150" r="1.1"/>
+    <circle cx="180" cy="210" r="1.0"/>
+    <circle cx="640" cy="215" r="1.0"/>
+  </g>
+
+  <!-- Warm Moon -->
+  <circle cx="275" cy="168" r="76" fill="url(#moonGlow)"/>
+  <circle cx="275" cy="168" r="24" fill="#fff5da" opacity="0.92"/>
+
+  <!-- Soft dusk clouds -->
+  <g fill="#e6a67e" opacity="0.16">
+    <ellipse cx="480" cy="400" rx="260" ry="26"/>
+    <ellipse cx="980" cy="360" rx="310" ry="22"/>
+    <ellipse cx="1280" cy="445" rx="230" ry="20"/>
+    <ellipse cx="220" cy="460" rx="190" ry="18"/>
+  </g>
+
+  <!-- Distant misty hills -->
+  <path d="M0,555 Q190,485 380,535 T790,520 T1210,510 T1600,535 L1600,620 L0,620 Z" fill="#182336" opacity="0.72"/>
+
+  <!-- Zhujiang New Town Skyline (left & center) -->
+  <g opacity="0.96">
+    <!-- Left low skyline -->
+    <rect x="60" y="510" width="44" height="108" fill="#141e30"/>
+    <rect x="112" y="480" width="52" height="138" fill="#18253b"/>
+    <rect x="172" y="498" width="38" height="120" fill="#121b2c"/>
+    <rect x="218" y="448" width="60" height="170" fill="url(#glassTower)"/>
+    <rect x="288" y="490" width="48" height="128" fill="#162235"/>
+    <rect x="346" y="468" width="42" height="150" fill="#1a2940"/>
+    <rect x="398" y="505" width="50" height="113" fill="#131c2e"/>
+
+    <!-- IFC West Tower (smooth rounded taper) -->
+    <path d="M510,618 L522,315 Q548,295 574,315 L586,618 Z" fill="url(#glassTower)"/>
+    <line x1="532" y1="318" x2="528" y2="615" stroke="#6aa0d8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="548" y1="308" x2="548" y2="615" stroke="#6aa0d8" stroke-opacity="0.34" stroke-width="1.2"/>
+    <line x1="564" y1="318" x2="568" y2="615" stroke="#6aa0d8" stroke-opacity="0.28" stroke-width="1.2"/>
+
+    <!-- CTF Finance Centre East Tower (stepped silhouette) -->
+    <path d="M635,618 L635,280 L664,280 L664,258 L692,258 L692,292 L706,292 L706,618 Z" fill="url(#glassTower)"/>
+    <rect x="642" y="294" width="54" height="2" fill="#f7ca7c" opacity="0.7"/>
+    <rect x="642" y="340" width="54" height="1.5" fill="#9bc7f0" opacity="0.35"/>
+    <rect x="642" y="410" width="54" height="1.5" fill="#9bc7f0" opacity="0.3"/>
+
+    <!-- Central axis lower towers -->
+    <rect x="462" y="478" width="38" height="140" fill="#172438"/>
+    <rect x="598" y="462" width="28" height="156" fill="#152033"/>
+    <rect x="718" y="440" width="46" height="178" fill="#18253b"/>
+    <rect x="772" y="486" width="54" height="132" fill="#131c2e"/>
+    <rect x="836" y="454" width="42" height="164" fill="#1d2c45"/>
+
+    <!-- Distant right-side towers -->
+    <rect x="1180" y="495" width="46" height="123" fill="#172338"/>
+    <rect x="1236" y="458" width="52" height="160" fill="#141e30"/>
+    <rect x="1298" y="510" width="38" height="108" fill="#1b2942"/>
+    <rect x="1348" y="485" width="58" height="133" fill="#141e30"/>
+    <rect x="1420" y="505" width="44" height="113" fill="#182438"/>
+  </g>
+
+  <!-- Subtle warm illuminated city windows -->
+  <g fill="#ffdf9b" opacity="0.62">
+    <rect x="230" y="468" width="4" height="3"/><rect x="242" y="468" width="4" height="3"/><rect x="256" y="478" width="4" height="3"/>
+    <rect x="232" y="502" width="4" height="3"/><rect x="250" y="518" width="5" height="3"/><rect x="262" y="534" width="4" height="3"/>
+    <rect x="536" y="340" width="5" height="3"/><rect x="556" y="366" width="5" height="3"/><rect x="542" y="402" width="6" height="3"/>
+    <rect x="530" y="452" width="5" height="3"/><rect x="554" y="488" width="6" height="3"/><rect x="540" y="536" width="5" height="3"/>
+    <rect x="652" y="318" width="5" height="3"/><rect x="674" y="352" width="5" height="3"/><rect x="660" y="388" width="6" height="3"/>
+    <rect x="648" y="446" width="5" height="3"/><rect x="678" y="480" width="6" height="3"/><rect x="656" y="520" width="5" height="3"/>
+    <rect x="728" y="466" width="4" height="3"/><rect x="744" y="492" width="5" height="3"/><rect x="850" y="484" width="4" height="3"/>
+    <rect x="1250" y="482" width="4" height="3"/><rect x="1266" y="512" width="5" height="3"/><rect x="1364" y="516" width="5" height="3"/>
+  </g>
+
+  <!-- Guangdong Museum subtle box silhouette -->
+  <rect x="380" y="562" width="110" height="44" rx="3" fill="#201a1e" stroke="#d99a3e" stroke-opacity="0.4" stroke-width="1"/>
+  <rect x="394" y="572" width="16" height="10" fill="#c88a2e" opacity="0.45"/>
+  <rect x="424" y="582" width="18" height="8" fill="#b92b27" opacity="0.5"/>
+  <rect x="456" y="570" width="20" height="12" fill="#e5b762" opacity="0.4"/>
+
+  <!-- CANTON TOWER ("Little Slender Waist / 小蛮腰") -->
+  <g id="canton-tower" transform="translate(1038, 0)">
+    <!-- Ambient aura -->
+    <ellipse cx="0" cy="360" rx="108" ry="265" fill="#e87b56" opacity="0.14"/>
+    <!-- Spire (solid tapered rect so userSpace/objectBoundingBox gradient renders cleanly) -->
+    <polygon points="-3,68 3,68 5.5,212 -5.5,212" fill="url(#towerGlow)" filter="url(#softGlow)"/>
+    <circle cx="0" cy="68" r="5.5" fill="#fff6d6" filter="url(#softGlow)"/>
+    <ellipse cx="0" cy="128" rx="9.5" ry="3.2" fill="#ffe7a8"/>
+    <ellipse cx="0" cy="168" rx="13.5" ry="4.2" fill="#ffc982"/>
+
+    <!-- Twisted hyperboloid outer silhouette -->
+    <path d="M-42,208 Q-12,356 -66,612 L66,612 Q12,356 42,208 Z" fill="url(#towerGlow)" opacity="0.28"/>
+
+    <!-- Diagonal lattice steel ribbons -->
+    <g stroke="url(#towerGlow)" stroke-width="2.1" fill="none" opacity="0.92">
+      <path d="M-42,208 Q2,360 66,612"/>
+      <path d="M-30,208 Q10,360 50,612"/>
+      <path d="M-14,208 Q16,360 28,612"/>
+      <path d="M2,208 Q2,360 -2,612"/>
+      <path d="M18,208 Q-10,360 -32,612"/>
+      <path d="M32,208 Q-14,360 -52,612"/>
+      <path d="M42,208 Q-2,360 -66,612"/>
+
+      <path d="M42,208 Q-4,358 -66,612" stroke="#ffe5a3" stroke-opacity="0.7"/>
+      <path d="M24,208 Q-20,358 -42,612" stroke="#ffe5a3" stroke-opacity="0.65"/>
+      <path d="M-24,208 Q20,358 42,612" stroke="#ffe5a3" stroke-opacity="0.65"/>
+      <path d="M-42,208 Q4,358 66,612" stroke="#ffad7a" stroke-opacity="0.8"/>
+    </g>
+
+    <!-- Horizontal glowing rings emphasizing the slender waist -->
+    <g fill="none" stroke="#fff0c4" stroke-opacity="0.68" stroke-width="1.4">
+      <ellipse cx="0" cy="210" rx="42" ry="7" stroke-width="2.6"/>
+      <ellipse cx="0" cy="248" rx="34" ry="5"/>
+      <ellipse cx="0" cy="292" rx="28" ry="4"/>
+      <ellipse cx="0" cy="338" rx="23" ry="3.5" stroke="#ffcf88" stroke-width="2.2"/>
+      <ellipse cx="0" cy="382" rx="24" ry="3.8"/>
+      <ellipse cx="0" cy="430" rx="30" ry="4.5"/>
+      <ellipse cx="0" cy="482" rx="39" ry="5.5"/>
+      <ellipse cx="0" cy="536" rx="50" ry="6.5"/>
+      <ellipse cx="0" cy="590" rx="62" ry="7.5"/>
+    </g>
+
+    <!-- Top glowing crown halo -->
+    <ellipse cx="0" cy="208" rx="45" ry="9" fill="none" stroke="#ffd885" stroke-width="3" filter="url(#softGlow)"/>
+    <!-- Core illuminated elevator shaft -->
+    <rect x="-1.6" y="208" width="3.2" height="404" fill="#fff2cf" opacity="0.45"/>
+  </g>
+
+  <!-- Pearl River -->
+  <rect y="612" width="1600" height="288" fill="url(#pearlWater)"/>
+
+  <!-- River embankment glow line -->
+  <rect y="610" width="1600" height="4" fill="#f7ca7c" opacity="0.65"/>
+
+  <!-- Liede Bridge shell arch silhouette on mid-right -->
+  <g transform="translate(80, 0)">
+    <path d="M845,622 Q955,480 1070,622" fill="none" stroke="url(#bridgeGold)" stroke-width="6"/>
+    <path d="M860,622 Q955,500 1055,622" fill="none" stroke="#ffe7a8" stroke-opacity="0.55" stroke-width="2"/>
+    <g stroke="#f6ce82" stroke-opacity="0.4" stroke-width="1">
+      <line x1="895" y1="564" x2="895" y2="618"/>
+      <line x1="920" y1="540" x2="920" y2="618"/>
+      <line x1="945" y1="528" x2="945" y2="618"/>
+      <line x1="970" y1="528" x2="970" y2="618"/>
+      <line x1="995" y1="540" x2="995" y2="618"/>
+      <line x1="1020" y1="564" x2="1020" y2="618"/>
+    </g>
+    <line x1="720" y1="620" x2="1220" y2="620" stroke="#ffe3a6" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- Shimmering Reflections on Pearl River -->
+  <g filter="url(#waterBlur)" opacity="0.55">
+    <!-- Canton Tower reflection -->
+    <path d="M1000,624 L1076,624 L1048,790 L1028,790 Z" fill="url(#towerGlow)"/>
+    <rect x="1034" y="790" width="8" height="75" fill="#f7be72" opacity="0.6"/>
+    <!-- Skyline reflections -->
+    <rect x="520" y="624" width="60" height="120" fill="#4f83bd" opacity="0.3"/>
+    <rect x="640" y="624" width="62" height="145" fill="#c89448" opacity="0.28"/>
+    <rect x="224" y="624" width="52" height="90" fill="#4d79aa" opacity="0.25"/>
+  </g>
+
+  <!-- Horizontal water ripples -->
+  <g stroke="#f8d28c" stroke-linecap="round" opacity="0.34">
+    <line x1="980" y1="646" x2="1096" y2="646" stroke-width="2.5"/>
+    <line x1="995" y1="672" x2="1080" y2="672" stroke-width="2"/>
+    <line x1="1012" y1="704" x2="1068" y2="704" stroke-width="1.8"/>
+    <line x1="1002" y1="740" x2="1074" y2="740" stroke-width="1.6"/>
+    <line x1="510" y1="654" x2="588" y2="654" stroke-width="1.6" stroke="#8cb8e8"/>
+    <line x1="635" y1="668" x2="710" y2="668" stroke-width="1.8"/>
+    <line x1="190" y1="680" x2="290" y2="680" stroke-width="1.4" stroke="#e8b878"/>
+    <line x1="780" y1="726" x2="900" y2="726" stroke-width="1.5"/>
+    <line x1="340" y1="762" x2="460" y2="762" stroke-width="1.3"/>
+    <line x1="1170" y1="696" x2="1320" y2="696" stroke-width="1.5"/>
+  </g>
+
+  <!-- Illuminated Pearl River Cruise Boat -->
+  <g transform="translate(650, 692)">
+    <ellipse cx="48" cy="22" rx="68" ry="8" fill="#f7ca7c" opacity="0.24"/>
+    <path d="M0,12 L96,12 L84,22 L12,22 Z" fill="#182235" stroke="#f2c478" stroke-width="1.2"/>
+    <rect x="14" y="4" width="66" height="8" rx="2" fill="#ffe7ad" opacity="0.9"/>
+    <rect x="24" y="-2" width="40" height="6" rx="1.5" fill="#d95843" opacity="0.88"/>
+  </g>
+
+  <!-- Foreground Crimson Kapok Blossom Branch (Guangzhou City Flower) -->
+  <g id="kapok-branch">
+    <!-- Dark woody branch sweeping from upper-right -->
+    <path d="M1610,72 Q1490,115 1412,188 Q1358,238 1280,262" fill="none" stroke="#241315" stroke-width="16" stroke-linecap="round"/>
+    <path d="M1480,126 Q1465,190 1440,250" fill="none" stroke="#241315" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1382,210 Q1375,155 1352,118" fill="none" stroke="#241315" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1496,142 Q1530,192 1545,260" fill="none" stroke="#2a1719" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Kapok Flower 1 -->
+    <g transform="translate(1352,118) rotate(-20)">
+      <ellipse cx="0" cy="-22" rx="14" ry="26" fill="url(#kapokPetal)"/>
+      <ellipse cx="22" cy="-6" rx="14" ry="26" transform="rotate(72,22,-6)" fill="url(#kapokPetal)"/>
+      <ellipse cx="14" cy="20" rx="14" ry="26" transform="rotate(144,14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-14" cy="20" rx="14" ry="26" transform="rotate(216,-14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-22" cy="-6" rx="14" ry="26" transform="rotate(288,-22,-6)" fill="url(#kapokPetal)"/>
+      <circle cx="0" cy="0" r="8" fill="#5e1513"/>
+      <g stroke="#f8d48c" stroke-width="1.6">
+        <line x1="0" y1="0" x2="-6" y2="-11"/><line x1="0" y1="0" x2="7" y2="-10"/>
+        <line x1="0" y1="0" x2="10" y2="3"/><line x1="0" y1="0" x2="-9" y2="5"/>
+      </g>
+    </g>
+
+    <!-- Kapok Flower 2 (large foreground) -->
+    <g transform="translate(1440,250) rotate(18) scale(1.22)">
+      <ellipse cx="0" cy="-22" rx="14" ry="26" fill="url(#kapokPetal)"/>
+      <ellipse cx="22" cy="-6" rx="14" ry="26" transform="rotate(72,22,-6)" fill="url(#kapokPetal)"/>
+      <ellipse cx="14" cy="20" rx="14" ry="26" transform="rotate(144,14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-14" cy="20" rx="14" ry="26" transform="rotate(216,-14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-22" cy="-6" rx="14" ry="26" transform="rotate(288,-22,-6)" fill="url(#kapokPetal)"/>
+      <circle cx="0" cy="0" r="8.5" fill="#5e1513"/>
+      <g stroke="#f8d48c" stroke-width="1.6">
+        <line x1="0" y1="0" x2="-5" y2="-12"/><line x1="0" y1="0" x2="6" y2="-11"/>
+        <line x1="0" y1="0" x2="11" y2="2"/><line x1="0" y1="0" x2="-10" y2="6"/>
+      </g>
+    </g>
+
+    <!-- Kapok Flower 3 -->
+    <g transform="translate(1285,262) rotate(-42) scale(0.92)">
+      <ellipse cx="0" cy="-22" rx="14" ry="26" fill="url(#kapokPetal)"/>
+      <ellipse cx="22" cy="-6" rx="14" ry="26" transform="rotate(72,22,-6)" fill="url(#kapokPetal)"/>
+      <ellipse cx="14" cy="20" rx="14" ry="26" transform="rotate(144,14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-14" cy="20" rx="14" ry="26" transform="rotate(216,-14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-22" cy="-6" rx="14" ry="26" transform="rotate(288,-22,-6)" fill="url(#kapokPetal)"/>
+      <circle cx="0" cy="0" r="7.5" fill="#5e1513"/>
+    </g>
+
+    <!-- Kapok Flower 4 -->
+    <g transform="translate(1545,256) rotate(32) scale(0.96)">
+      <ellipse cx="0" cy="-22" rx="14" ry="26" fill="url(#kapokPetal)"/>
+      <ellipse cx="22" cy="-6" rx="14" ry="26" transform="rotate(72,22,-6)" fill="url(#kapokPetal)"/>
+      <ellipse cx="14" cy="20" rx="14" ry="26" transform="rotate(144,14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-14" cy="20" rx="14" ry="26" transform="rotate(216,-14,20)" fill="url(#kapokPetal)"/>
+      <ellipse cx="-22" cy="-6" rx="14" ry="26" transform="rotate(288,-22,-6)" fill="url(#kapokPetal)"/>
+      <circle cx="0" cy="0" r="7.5" fill="#5e1513"/>
+    </g>
+
+    <!-- Crimson bud -->
+    <ellipse cx="1495" cy="112" rx="9" ry="18" transform="rotate(-35,1495,112)" fill="#b92b27"/>
+    <ellipse cx="1492" cy="124" rx="7" ry="8" fill="#2a1719"/>
+  </g>
+</svg>
