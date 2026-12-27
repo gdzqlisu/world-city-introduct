@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c4e73"/>
+      <stop offset="55%" stop-color="#87b2bf"/>
+      <stop offset="100%" stop-color="#f7ebd4"/>
+    </linearGradient>
+    <linearGradient id="canalWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#35666e"/>
+      <stop offset="55%" stop-color="#1d3557"/>
+      <stop offset="100%" stop-color="#122136"/>
+    </linearGradient>
+    <linearGradient id="brickGrey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b7178"/>
+      <stop offset="100%" stop-color="#484e54"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe599" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#e35336" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#b92b27" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Clear golden Lingnan afternoon sky -->
+  <rect width="960" height="420" fill="url(#skyDay)"/>
+  <circle cx="805" cy="112" r="42" fill="#fff4d4" opacity="0.88"/>
+
+  <!-- Left Heritage Hall with Wok-Ear Gables (镬耳屋) -->
+  <g transform="translate(80, 145)">
+    <!-- Grey brick facade -->
+    <rect x="0" y="95" width="320" height="190" fill="url(#brickGrey)"/>
+    <!-- Iconic rounded Wok-Ear Gable (left & right ears) -->
+    <path d="M-8,95 Q-8,28 32,28 Q62,28 62,74 L62,95 Z" fill="#555b61" stroke="#dfe3e6" stroke-width="4"/>
+    <path d="M258,95 L258,74 Q258,28 288,28 Q328,28 328,95 Z" fill="#555b61" stroke="#dfe3e6" stroke-width="4"/>
+    <!-- Decorative pitched roof & ornate ceramic ridge -->
+    <path d="M-12,95 L160,34 L332,95 Z" fill="#2e3b46" stroke="#c88a2e" stroke-width="3"/>
+    <rect x="70" y="56" width="180" height="12" rx="4" fill="#c88a2e"/>
+    <!-- Ornate ridge sculptures -->
+    <g fill="#2a6f5e">
+      <circle cx="105" cy="54" r="9"/><circle cx="160" cy="48" r="12"/><circle cx="215" cy="54" r="9"/>
+    </g>
+    <g fill="#e3a646">
+      <circle cx="132" cy="56" r="6"/><circle cx="188" cy="56" r="6"/>
+    </g>
+
+    <!-- Grand Manzhou Chuang (满洲窗) stained-glass windows -->
+    <g transform="translate(46, 134)">
+      <rect width="102" height="106" fill="#2a1d17" stroke="#c88a2e" stroke-width="4"/>
+      <rect x="6" y="6" width="42" height="44" fill="#b92b27"/>
+      <rect x="54" y="6" width="42" height="44" fill="#c88a2e"/>
+      <rect x="6" y="56" width="42" height="44" fill="#1d3557"/>
+      <rect x="54" y="56" width="42" height="44" fill="#2a6f5e"/>
+      <polygon points="51,28 73,53 51,78 29,53" fill="#f7dca3" opacity="0.88"/>
+    </g>
+    <g transform="translate(174, 134)">
+      <rect width="102" height="106" fill="#2a1d17" stroke="#c88a2e" stroke-width="4"/>
+      <rect x="6" y="6" width="42" height="44" fill="#1d3557"/>
+      <rect x="54" y="6" width="42" height="44" fill="#2a6f5e"/>
+      <rect x="6" y="56" width="42" height="44" fill="#c88a2e"/>
+      <rect x="54" y="56" width="42" height="44" fill="#b92b27"/>
+      <polygon points="51,28 73,53 51,78 29,53" fill="#f7dca3" opacity="0.88"/>
+    </g>
+  </g>
+
+  <!-- Right Yongqing Fang Qilou / Ancestral House -->
+  <g transform="translate(590, 172)">
+    <rect x="0" y="75" width="300" height="184" fill="#5e6369"/>
+    <path d="M-6,75 Q-6,22 26,22 Q54,22 54,60 L54,75 Z" fill="#4f5459" stroke="#e4e7ea" stroke-width="3.5"/>
+    <path d="M246,75 L246,60 Q246,22 274,22 Q306,22 306,75 Z" fill="#4f5459" stroke="#e4e7ea" stroke-width="3.5"/>
+    <path d="M-10,75 L150,24 L310,75 Z" fill="#293440" stroke="#c88a2e" stroke-width="2.5"/>
+    <!-- Manzhou arched windows -->
+    <g transform="translate(46, 112)">
+      <rect width="58" height="82" rx="28" fill="#1d3557" stroke="#c88a2e" stroke-width="3"/>
+      <rect x="10" y="28" width="38" height="44" fill="#c88a2e" opacity="0.85"/>
+    </g>
+    <g transform="translate(124, 112)">
+      <rect width="58" height="82" rx="28" fill="#b92b27" stroke="#c88a2e" stroke-width="3"/>
+      <rect x="10" y="28" width="38" height="44" fill="#2a6f5e" opacity="0.88"/>
+    </g>
+    <g transform="translate(202, 112)">
+      <rect width="58" height="82" rx="28" fill="#2a6f5e" stroke="#c88a2e" stroke-width="3"/>
+      <rect x="10" y="28" width="38" height="44" fill="#f2c478" opacity="0.88"/>
+    </g>
+  </g>
+
+  <!-- Glowing Red Lanterns -->
+  <g>
+    <circle cx="150" cy="272" r="36" fill="url(#lanternGlow)"/>
+    <ellipse cx="150" cy="272" rx="14" ry="18" fill="#c83029"/>
+    <line x1="150" y1="290" x2="150" y2="306" stroke="#f2c478" stroke-width="2"/>
+
+    <circle cx="340" cy="272" r="36" fill="url(#lanternGlow)"/>
+    <ellipse cx="340" cy="272" rx="14" ry="18" fill="#c83029"/>
+    <line x1="340" y1="290" x2="340" y2="306" stroke="#f2c478" stroke-width="2"/>
+
+    <circle cx="670" cy="296" r="36" fill="url(#lanternGlow)"/>
+    <ellipse cx="670" cy="296" rx="13" ry="17" fill="#c83029"/>
+    <line x1="670" y1="313" x2="670" y2="328" stroke="#f2c478" stroke-width="2"/>
+
+    <circle cx="840" cy="296" r="36" fill="url(#lanternGlow)"/>
+    <ellipse cx="840" cy="296" rx="13" ry="17" fill="#c83029"/>
+    <line x1="840" y1="313" x2="840" y2="328" stroke="#f2c478" stroke-width="2"/>
+  </g>
+
+  <!-- Calm Xiguan Canal -->
+  <rect y="425" width="960" height="175" fill="url(#canalWater)"/>
+
+  <!-- Iconic Yongqing Fang Moon Bridge (月亮桥) & full-moon reflection -->
+  <g transform="translate(480, 425)">
+    <!-- Stone bridge deck & arch -->
+    <path d="M-210,16 Q0,-108 210,16 L210,32 L80,32 A80,72 0 0 0 -80,32 L-210,32 Z" fill="#c7bfb0" stroke="#787166" stroke-width="2"/>
+    <path d="M-80,32 A80,72 0 0 1 80,32" fill="none" stroke="#ffd885" stroke-width="4"/>
+    <!-- Reflected lower half forming glowing full moon -->
+    <path d="M-80,32 A80,72 0 0 0 80,32" fill="#f7ca7c" fill-opacity="0.22" stroke="#ffd885" stroke-width="3.5" stroke-opacity="0.72"/>
+    <!-- Golden ripple bars inside reflection -->
+    <g stroke="#ffe3a3" stroke-opacity="0.45" stroke-width="2">
+      <line x1="-58" y1="54" x2="58" y2="54"/>
+      <line x1="-46" y1="74" x2="46" y2="74"/>
+      <line x1="-28" y1="92" x2="28" y2="92"/>
+    </g>
+  </g>
+
+  <!-- Lantern & window reflections on canal -->
+  <g opacity="0.28">
+    <rect x="135" y="458" width="30" height="65" rx="8" fill="#e8583c"/>
+    <rect x="325" y="465" width="28" height="58" rx="8" fill="#e8583c"/>
+    <rect x="655" y="472" width="26" height="52" rx="8" fill="#e8583c"/>
+    <rect x="825" y="470" width="26" height="54" rx="8" fill="#e8583c"/>
+  </g>
+</svg>
