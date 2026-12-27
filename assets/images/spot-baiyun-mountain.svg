@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="morningSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c4e73"/>
+      <stop offset="38%" stop-color="#6fa0a8"/>
+      <stop offset="72%" stop-color="#f2cf94"/>
+      <stop offset="100%" stop-color="#fae9c5"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="72%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#fff8e3" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#ffd585" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffd585" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridgeFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e7c85"/>
+      <stop offset="100%" stop-color="#92b6b0"/>
+    </linearGradient>
+    <linearGradient id="ridgeMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a6f5e"/>
+      <stop offset="100%" stop-color="#4c8c78"/>
+    </linearGradient>
+    <linearGradient id="ridgeNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4d42"/>
+      <stop offset="100%" stop-color="#0f2c25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Golden morning sky -->
+  <rect width="960" height="600" fill="url(#morningSky)"/>
+  <rect width="960" height="600" fill="url(#sunHalo)"/>
+  <circle cx="690" cy="190" r="46" fill="#fff7dd" opacity="0.92"/>
+
+  <!-- Distant misty mountain range -->
+  <path d="M0,375 Q140,265 310,320 Q460,235 615,315 Q785,240 960,330 L960,600 L0,600 Z" fill="url(#ridgeFar)"/>
+
+  <!-- Distant hazy Canton skyline & Canton Tower silhouette in valley -->
+  <g fill="#5b7a85" opacity="0.46">
+    <rect x="650" y="318" width="18" height="72"/>
+    <rect x="676" y="294" width="22" height="96"/>
+    <rect x="708" y="328" width="16" height="62"/>
+    <rect x="730" y="312" width="20" height="78"/>
+    <!-- Delicate Canton Tower silhouette -->
+    <path d="M778,390 Q786,330 781,270 L787,270 Q782,330 790,390 Z"/>
+    <line x1="784" y1="242" x2="784" y2="270" stroke="#5b7a85" stroke-width="2"/>
+  </g>
+
+  <!-- Drifting white cloud bands ("White Cloud Mountain / 白云山") -->
+  <g fill="#fffdf6" opacity="0.62">
+    <ellipse cx="260" cy="348" rx="220" ry="22"/>
+    <ellipse cx="640" cy="366" rx="250" ry="26"/>
+    <ellipse cx="830" cy="350" rx="180" ry="18"/>
+  </g>
+
+  <!-- Midground emerald slopes -->
+  <path d="M0,390 Q180,295 390,395 Q595,315 805,418 Q900,382 960,400 L960,600 L0,600 Z" fill="url(#ridgeMid)"/>
+
+  <!-- Soft drifting lower mist -->
+  <g fill="#faf6ee" opacity="0.42">
+    <ellipse cx="520" cy="435" rx="290" ry="20"/>
+    <ellipse cx="180" cy="458" rx="210" ry="18"/>
+  </g>
+
+  <!-- Foreground ridge & Moxing Ridge Lingnan Pavilion -->
+  <path d="M0,455 Q210,360 445,455 Q650,515 960,470 L960,600 L0,600 Z" fill="url(#ridgeNear)"/>
+
+  <!-- Lingnan Pavilion perched on peak -->
+  <g transform="translate(248, 306)">
+    <!-- Stone base -->
+    <rect x="-64" y="102" width="128" height="18" rx="3" fill="#b8b0a1"/>
+    <!-- Crimson columns -->
+    <g fill="#b92b27">
+      <rect x="-46" y="42" width="9" height="60"/>
+      <rect x="-18" y="42" width="9" height="60"/>
+      <rect x="10" y="42" width="9" height="60"/>
+      <rect x="38" y="42" width="9" height="60"/>
+    </g>
+    <!-- Wooden railing -->
+    <rect x="-46" y="80" width="93" height="6" fill="#d9a04e"/>
+    <!-- Lower glazed jade roof with upturned eaves -->
+    <path d="M-86,44 Q-45,30 0,8 Q45,30 86,44 Q42,50 0,48 Q-42,50 -86,44 Z" fill="#1e594a" stroke="#e3b662" stroke-width="1.5"/>
+    <!-- Upper tier roof -->
+    <rect x="-26" y="6" width="52" height="16" fill="#9c2620"/>
+    <path d="M-56,10 Q-28,-4 0,-24 Q28,-4 56,10 Q28,15 0,14 Q-28,15 -56,10 Z" fill="#2a6f5e" stroke="#f0c878" stroke-width="1.5"/>
+    <!-- Gold finial -->
+    <circle cx="0" cy="-29" r="5" fill="#f5cd79"/>
+  </g>
+
+  <!-- Stylized Lingnan pine silhouettes framing left edge -->
+  <g fill="#0c241f">
+    <path d="M62,600 L72,465 L86,465 L94,600 Z"/>
+    <ellipse cx="78" cy="458" rx="58" ry="18"/>
+    <ellipse cx="48" cy="436" rx="44" ry="15"/>
+    <ellipse cx="102" cy="426" rx="42" ry="14"/>
+    <ellipse cx="74" cy="404" rx="34" ry="12"/>
+  </g>
+
+  <!-- Gentle gliding cranes/birds -->
+  <g fill="none" stroke="#304854" stroke-width="2" stroke-linecap="round" opacity="0.72">
+    <path d="M512,188 Q522,178 532,188 Q542,178 552,188"/>
+    <path d="M562,214 Q569,206 576,214 Q583,206 590,214"/>
+    <path d="M476,226 Q482,220 488,226 Q494,220 500,226"/>
+  </g>
+</svg>
