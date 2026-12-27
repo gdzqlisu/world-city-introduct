@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="yuexiuSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#284c70"/>
+      <stop offset="48%" stop-color="#8bb1ad"/>
+      <stop offset="85%" stop-color="#f2cd8c"/>
+      <stop offset="100%" stop-color="#fae6bd"/>
+    </linearGradient>
+    <linearGradient id="graniteRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9c0b0"/>
+      <stop offset="60%" stop-color="#9e9484"/>
+      <stop offset="100%" stop-color="#696154"/>
+    </linearGradient>
+    <linearGradient id="ramStone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf5ea"/>
+      <stop offset="60%" stop-color="#d8ceb9"/>
+      <stop offset="100%" stop-color="#a89d87"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Golden afternoon sky -->
+  <rect width="960" height="600" fill="url(#yuexiuSky)"/>
+  <circle cx="240" cy="150" r="56" fill="#fff5da" opacity="0.72"/>
+
+  <!-- Soft park hills -->
+  <path d="M0,415 Q240,320 520,395 Q760,335 960,390 L960,600 L0,600 Z" fill="#2a6f5e"/>
+
+  <!-- Ancient Ming Dynasty City Wall -->
+  <rect x="440" y="348" width="520" height="90" fill="#7c3e32"/>
+  <g fill="#5e2d24" opacity="0.45">
+    <rect x="440" y="366" width="520" height="4"/>
+    <rect x="440" y="390" width="520" height="4"/>
+    <rect x="440" y="414" width="520" height="4"/>
+  </g>
+
+  <!-- Crimson 5-Story Zhenhai Tower (镇海楼) -->
+  <g transform="translate(690, 118)">
+    <!-- Body & tiers -->
+    <rect x="-86" y="182" width="172" height="58" fill="#a82824"/>
+    <rect x="-78" y="138" width="156" height="46" fill="#b92b27"/>
+    <rect x="-70" y="96" width="140" height="44" fill="#a82824"/>
+    <rect x="-62" y="56" width="124" height="42" fill="#b92b27"/>
+    <rect x="-54" y="18" width="108" height="40" fill="#a82824"/>
+    <!-- Layered Jade glazed upturned roofs -->
+    <path d="M-112,184 Q0,172 112,184 L100,192 L-100,192 Z" fill="#245c4e"/>
+    <path d="M-104,140 Q0,128 104,140 L92,148 L-92,148 Z" fill="#2a6f5e"/>
+    <path d="M-94,98 Q0,86 94,98 L82,106 L-82,106 Z" fill="#245c4e"/>
+    <path d="M-86,58 Q0,46 86,58 L74,66 L-74,66 Z" fill="#2a6f5e"/>
+    <path d="M-88,20 Q0,-24 88,20 L74,28 L-74,28 Z" fill="#1e5245" stroke="#e5b864" stroke-width="2"/>
+    <!-- Gold warm windows -->
+    <g fill="#f7ca7c" opacity="0.82">
+      <rect x="-12" y="34" width="24" height="16" rx="2"/>
+      <rect x="-38" y="72" width="18" height="16" rx="2"/><rect x="20" y="72" width="18" height="16" rx="2"/>
+      <rect x="-10" y="112" width="20" height="18" rx="2"/>
+      <rect x="-46" y="152" width="18" height="18" rx="2"/><rect x="28" y="152" width="18" height="18" rx="2"/>
+      <rect x="-14" y="198" width="28" height="38" rx="2"/>
+    </g>
+  </g>
+
+  <!-- Foreground dark emerald ground -->
+  <path d="M0,460 Q280,415 560,468 T960,455 L960,600 L0,600 Z" fill="#174238"/>
+
+  <!-- Granite pedestal rocks -->
+  <path d="M125,520 Q160,415 260,398 Q360,382 465,420 Q535,455 560,528 L125,528 Z" fill="url(#graniteRock)"/>
+
+  <!-- Iconic Five Rams Stone Sculpture (五羊石像) -->
+  <g id="five-rams" transform="translate(310, 392)" fill="url(#ramStone)" stroke="#756b5d" stroke-width="1.5">
+    <!-- Central proud Standing Ram (looking skyward) -->
+    <g transform="translate(0, -45)">
+      <path d="M-28,60 L-22,22 Q-18,4 0,4 L24,6 Q38,10 38,32 L38,60 L26,60 L24,34 L-12,34 L-16,60 Z"/>
+      <!-- Curved neck & proud head -->
+      <path d="M16,12 L24,-46 Q30,-60 44,-54 L66,-44 Q72,-36 62,-28 L42,-28 L34,12 Z"/>
+      <!-- Grand curled horn -->
+      <path d="M36,-56 Q16,-78 2,-60 Q-4,-48 10,-46" fill="none" stroke="#968b78" stroke-width="8" stroke-linecap="round"/>
+      <!-- Golden rice stalk in mouth -->
+      <path d="M62,-32 Q84,-24 94,-4" fill="none" stroke="#d9a036" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Left Ram 1 (reclining) -->
+    <g transform="translate(-88, 12) scale(0.84)">
+      <ellipse cx="0" cy="14" rx="46" ry="26"/>
+      <path d="M-36,4 Q-52,-20 -36,-38 L-16,-24 Z"/>
+      <path d="M-40,-34 Q-56,-48 -62,-34" fill="none" stroke="#968b78" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Right Ram 2 (grazing/bending) -->
+    <g transform="translate(88, 18) scale(0.82)">
+      <ellipse cx="0" cy="10" rx="44" ry="24"/>
+      <path d="M32,-2 Q52,18 46,36 L26,24 Z"/>
+      <path d="M40,2 Q56,-14 62,-2" fill="none" stroke="#968b78" stroke-width="5.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Lower Front Small Rams 3 & 4 -->
+    <g transform="translate(-32, 34) scale(0.68)">
+      <ellipse cx="0" cy="10" rx="42" ry="22"/>
+      <circle cx="-30" cy="-8" r="14"/>
+    </g>
+    <g transform="translate(36, 40) scale(0.62)">
+      <ellipse cx="0" cy="10" rx="40" ry="20"/>
+      <circle cx="28" cy="-8" r="13"/>
+    </g>
+  </g>
+
+  <!-- Overhead Banyan foliage canopy -->
+  <g fill="#12362d" opacity="0.88">
+    <ellipse cx="70" cy="60" rx="140" ry="62"/>
+    <ellipse cx="180" cy="30" rx="110" ry="48"/>
+    <ellipse cx="890" cy="52" rx="125" ry="56"/>
+  </g>
+</svg>
