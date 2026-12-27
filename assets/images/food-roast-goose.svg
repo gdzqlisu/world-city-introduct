@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="tableWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7efe2"/>
+      <stop offset="100%" stop-color="#e4d2b7"/>
+    </linearGradient>
+    <linearGradient id="gooseSkin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d46b28"/>
+      <stop offset="48%" stop-color="#9e3214"/>
+      <stop offset="100%" stop-color="#5e1808"/>
+    </linearGradient>
+    <linearGradient id="brothGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0be5b"/>
+      <stop offset="100%" stop-color="#c47f20"/>
+    </linearGradient>
+    <radialGradient id="plumSauce" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f7cf68"/>
+      <stop offset="65%" stop-color="#d48924"/>
+      <stop offset="100%" stop-color="#995810"/>
+    </radialGradient>
+    <filter id="shadowRoast" x="-18%" y="-18%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#2c1c0f" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Tabletop -->
+  <rect width="960" height="600" fill="url(#tableWarm)"/>
+  <!-- Subtle red lacquer table mat -->
+  <rect x="42" y="42" width="876" height="516" rx="26" fill="#fcf8f0" stroke="#b92b27" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- Main Canton Porcelain Platter with Crispy Roast Goose -->
+  <g transform="translate(360, 300)" filter="url(#shadowRoast)">
+    <ellipse rx="270" ry="188" fill="#fffdf9" stroke="#1d3557" stroke-width="5"/>
+    <ellipse rx="242" ry="162" fill="none" stroke="#1d3557" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="12 6"/>
+    <!-- Subtle garnish lettuce & cucumber slices -->
+    <g fill="#428258" opacity="0.88">
+      <ellipse cx="-160" cy="40" rx="52" ry="30" transform="rotate(-18,-160,40)"/>
+      <ellipse cx="-130" cy="-70" rx="46" ry="26" transform="rotate(20,-130,-70)"/>
+      <ellipse cx="150" cy="58" rx="48" ry="26" transform="rotate(14,150,58)"/>
+    </g>
+    <!-- Sliced glistening roast goose pieces arranged neatly -->
+    <g transform="rotate(-8)">
+      <rect x="-152" y="-88" width="44" height="176" rx="18" fill="url(#gooseSkin)" stroke="#4c1306" stroke-width="1.5"/>
+      <rect x="-102" y="-96" width="46" height="192" rx="18" fill="url(#gooseSkin)" stroke="#4c1306" stroke-width="1.5"/>
+      <rect x="-50" y="-100" width="48" height="200" rx="18" fill="url(#gooseSkin)" stroke="#4c1306" stroke-width="1.5"/>
+      <rect x="4" y="-96" width="46" height="192" rx="18" fill="url(#gooseSkin)" stroke="#4c1306" stroke-width="1.5"/>
+      <rect x="56" y="-88" width="44" height="176" rx="18" fill="url(#gooseSkin)" stroke="#4c1306" stroke-width="1.5"/>
+      <rect x="106" y="-76" width="42" height="152" rx="18" fill="url(#gooseSkin)" stroke="#4c1306" stroke-width="1.5"/>
+      <!-- Juicy tender meat cross-section bands -->
+      <g fill="#e8bda4" opacity="0.68">
+        <rect x="-144" y="34" width="28" height="44" rx="10"/>
+        <rect x="-94" y="36" width="30" height="48" rx="10"/>
+        <rect x="-42" y="38" width="32" height="50" rx="10"/>
+        <rect x="12" y="36" width="30" height="48" rx="10"/>
+        <rect x="64" y="34" width="28" height="44" rx="10"/>
+        <rect x="114" y="28" width="26" height="38" rx="10"/>
+      </g>
+      <!-- Glossy amber lacquer highlights -->
+      <g fill="#ffb869" opacity="0.45">
+        <ellipse cx="-134" cy="-35" rx="6" ry="34"/>
+        <ellipse cx="-82" cy="-38" rx="7" ry="38"/>
+        <ellipse cx="-28" cy="-42" rx="8" ry="40"/>
+        <ellipse cx="24" cy="-38" rx="7" ry="38"/>
+        <ellipse cx="75" cy="-34" rx="6" ry="34"/>
+        <ellipse cx="124" cy="-28" rx="5.5" ry="28"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Golden Sour Plum Sauce Dish -->
+  <g transform="translate(155, 480)" filter="url(#shadowRoast)">
+    <circle r="54" fill="#fffdf9" stroke="#1d3557" stroke-width="3"/>
+    <circle r="38" fill="url(#plumSauce)"/>
+    <ellipse cx="-10" cy="-12" rx="14" ry="7" transform="rotate(-24,-10,-12)" fill="#fff3c9" opacity="0.45"/>
+  </g>
+
+  <!-- Bamboo-Pole Wonton Noodle Bowl (upper-right) -->
+  <g transform="translate(745, 225)" filter="url(#shadowRoast)">
+    <circle r="136" fill="#fffdf9" stroke="#b92b27" stroke-width="4.5"/>
+    <circle r="118" fill="url(#brothGold)"/>
+    <!-- Golden wavy duck-egg noodles -->
+    <g fill="none" stroke="#fbe39c" stroke-width="6" stroke-linecap="round">
+      <path d="M-86,-22 Q-42,-58 0,-18 T86,-22"/>
+      <path d="M-92,4 Q-40,-34 10,8 T90,0"/>
+      <path d="M-82,30 Q-34,-6 18,32 T76,22"/>
+      <path d="M-64,-50 Q-16,-84 36,-42 T74,-48"/>
+      <path d="M-54,56 Q0,26 52,58"/>
+    </g>
+    <!-- Plump shrimp wontons peeking out -->
+    <g fill="#fdf2e7" stroke="#e4c2a8" stroke-width="1.5">
+      <ellipse cx="-42" cy="-28" rx="22" ry="16" transform="rotate(-20,-42,-28)"/>
+      <ellipse cx="40" cy="24" rx="23" ry="16" transform="rotate(15,40,24)"/>
+      <ellipse cx="-24" cy="44" rx="20" ry="14" transform="rotate(12,-24,44)"/>
+    </g>
+    <!-- Fresh scallion rings -->
+    <g fill="#2a6f5e">
+      <circle cx="-12" cy="-10" r="4.5"/><circle cx="14" cy="-26" r="4"/><circle cx="28" cy="-4" r="4.5"/>
+      <circle cx="-48" cy="14" r="4"/><circle cx="6" cy="20" r="4"/>
+    </g>
+  </g>
+
+  <!-- Double-Skin Milk Dessert Bowl (lower-right) -->
+  <g transform="translate(745, 458)" filter="url(#shadowRoast)">
+    <circle r="86" fill="#e9f2ee" stroke="#2a6f5e" stroke-width="4"/>
+    <circle r="72" fill="#fffdf6"/>
+    <!-- Subtle silky double-skin sheen -->
+    <ellipse cx="-14" cy="-18" rx="34" ry="18" transform="rotate(-18,-14,-18)" fill="#ffffff" opacity="0.7"/>
+    <!-- Sweet red bean topping -->
+    <g fill="#8c2623">
+      <ellipse cx="-12" cy="-6" rx="9" ry="6" transform="rotate(20,-12,-6)"/>
+      <ellipse cx="4" cy="-12" rx="9" ry="6" transform="rotate(-15,4,-12)"/>
+      <ellipse cx="14" cy="0" rx="8.5" ry="6" transform="rotate(10,14,0)"/>
+      <ellipse cx="-4" cy="8" rx="9" ry="6" transform="rotate(-20,-4,8)"/>
+      <ellipse cx="10" cy="14" rx="8" ry="5.5"/>
+      <ellipse cx="-18" cy="6" rx="8" ry="5.5"/>
+    </g>
+  </g>
+</svg>
