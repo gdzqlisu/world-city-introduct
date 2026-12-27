@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="silkSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172640"/>
+      <stop offset="36%" stop-color="#45334a"/>
+      <stop offset="68%" stop-color="#a84e36"/>
+      <stop offset="100%" stop-color="#e59e4c"/>
+    </linearGradient>
+    <radialGradient id="crimsonSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0c4"/>
+      <stop offset="52%" stop-color="#e87a42"/>
+      <stop offset="100%" stop-color="#b92b27" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="amberRiver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b86b35"/>
+      <stop offset="40%" stop-color="#473035"/>
+      <stop offset="100%" stop-color="#151d2e"/>
+    </linearGradient>
+    <linearGradient id="sailTan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3be86"/>
+      <stop offset="65%" stop-color="#b87e42"/>
+      <stop offset="100%" stop-color="#784b20"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Painterly Sunset Sky -->
+  <rect width="960" height="390" fill="url(#silkSky)"/>
+  <circle cx="520" cy="272" r="165" fill="url(#crimsonSun)"/>
+  <circle cx="520" cy="272" r="64" fill="#ffe1a0" opacity="0.88"/>
+
+  <!-- Subtle distant clouds -->
+  <g fill="#f0b67a" opacity="0.2">
+    <ellipse cx="280" cy="160" rx="190" ry="20"/>
+    <ellipse cx="740" cy="185" rx="220" ry="22"/>
+  </g>
+
+  <!-- Historic Thirteen Factories (十三行) & Lingnan Waterfront Houses -->
+  <g fill="#2b2024" stroke="#d99e52" stroke-opacity="0.32" stroke-width="1">
+    <!-- Far left Lingnan merchant houses -->
+    <rect x="0" y="305" width="90" height="86"/>
+    <path d="M-4,305 L45,274 L94,305 Z"/>
+    <rect x="94" y="294" width="110" height="97"/>
+    <path d="M90,294 L149,264 L208,294 Z"/>
+    <!-- Thirteen Factories neoclassical arched waterfront buildings -->
+    <rect x="212" y="298" width="142" height="93"/>
+    <rect x="364" y="310" width="116" height="81"/>
+    <rect x="650" y="304" width="136" height="87"/>
+    <rect x="794" y="292" width="166" height="99"/>
+    <path d="M788,292 L877,258 L966,292 Z"/>
+    <!-- Warm candlelit merchant windows -->
+    <g fill="#f7ca7c" opacity="0.72" stroke="none">
+      <rect x="228" y="316" width="14" height="22" rx="7"/>
+      <rect x="256" y="316" width="14" height="22" rx="7"/>
+      <rect x="284" y="316" width="14" height="22" rx="7"/>
+      <rect x="312" y="316" width="14" height="22" rx="7"/>
+      <rect x="382" y="328" width="12" height="18" rx="6"/>
+      <rect x="408" y="328" width="12" height="18" rx="6"/>
+      <rect x="434" y="328" width="12" height="18" rx="6"/>
+      <rect x="672" y="324" width="14" height="20" rx="7"/>
+      <rect x="702" y="324" width="14" height="20" rx="7"/>
+      <rect x="732" y="324" width="14" height="20" rx="7"/>
+      <rect x="818" y="318" width="16" height="22" rx="2"/>
+      <rect x="854" y="318" width="16" height="22" rx="2"/>
+      <rect x="890" y="318" width="16" height="22" rx="2"/>
+    </g>
+  </g>
+
+  <!-- Pearl River -->
+  <rect y="390" width="960" height="210" fill="url(#amberRiver)"/>
+
+  <!-- Golden sun path shimmer on river -->
+  <g stroke="#ffd98a" stroke-linecap="round" opacity="0.48">
+    <line x1="430" y1="406" x2="610" y2="406" stroke-width="3"/>
+    <line x1="452" y1="426" x2="588" y2="426" stroke-width="2.5"/>
+    <line x1="468" y1="452" x2="572" y2="452" stroke-width="2"/>
+    <line x1="440" y1="484" x2="600" y2="484" stroke-width="2"/>
+    <line x1="485" y1="520" x2="555" y2="520" stroke-width="1.6"/>
+  </g>
+
+  <!-- Distant Junk Boat 2 (silhouette left) -->
+  <g transform="translate(195, 360) scale(0.72)">
+    <path d="M-95,78 Q0,98 112,72 L90,104 L-75,104 Z" fill="#1d161a"/>
+    <line x1="-14" y1="84" x2="-14" y2="-64" stroke="#2e1f18" stroke-width="6"/>
+    <path d="M-14,-56 Q68,-34 74,42 L-14,50 Z" fill="#a86d3b" stroke="#5e391b" stroke-width="2"/>
+    <g stroke="#5e391b" stroke-width="1.5">
+      <line x1="-14" y1="-32" x2="46" y2="-22"/>
+      <line x1="-14" y1="-6" x2="64" y2="4"/>
+      <line x1="-14" y1="20" x2="72" y2="28"/>
+    </g>
+  </g>
+
+  <!-- Foreground Majestic Canton Merchant Junk (Maritime Silk Road) -->
+  <g transform="translate(650, 315)">
+    <!-- Shadow reflection -->
+    <ellipse cx="0" cy="186" rx="185" ry="20" fill="#0d121c" opacity="0.45"/>
+
+    <!-- Masts -->
+    <line x1="-30" y1="150" x2="-30" y2="-165" stroke="#2e1c12" stroke-width="8"/>
+    <line x1="78" y1="152" x2="78" y2="-100" stroke="#2e1c12" stroke-width="6"/>
+    <line x1="-118" y1="150" x2="-118" y2="-70" stroke="#2e1c12" stroke-width="5"/>
+
+    <!-- Main Ribbed Sail -->
+    <path d="M-26,-152 Q98,-128 104,48 L-26,64 Z" fill="url(#sailTan)" stroke="#5c3618" stroke-width="2.5"/>
+    <g stroke="#663b1a" stroke-width="2.2">
+      <line x1="-26" y1="-118" x2="48" y2="-104"/>
+      <line x1="-26" y1="-84" x2="72" y2="-68"/>
+      <line x1="-26" y1="-48" x2="88" y2="-32"/>
+      <line x1="-26" y1="-12" x2="98" y2="4"/>
+      <line x1="-26" y1="24" x2="103" y2="32"/>
+    </g>
+
+    <!-- Fore Sail -->
+    <path d="M82,-88 Q154,-66 154,54 L82,66 Z" fill="url(#sailTan)" stroke="#5c3618" stroke-width="2"/>
+    <g stroke="#663b1a" stroke-width="1.8">
+      <line x1="82" y1="-54" x2="132" y2="-40"/>
+      <line x1="82" y1="-18" x2="148" y2="-4"/>
+      <line x1="82" y1="22" x2="152" y2="30"/>
+    </g>
+
+    <!-- Mizzen Sail -->
+    <path d="M-114,-60 Q-62,-44 -60,46 L-114,56 Z" fill="url(#sailTan)" stroke="#5c3618" stroke-width="2"/>
+    <g stroke="#663b1a" stroke-width="1.6">
+      <line x1="-114" y1="-26" x2="-74" y2="-18"/>
+      <line x1="-114" y1="8" x2="-63" y2="16"/>
+    </g>
+
+    <!-- Crimson pennant waving at main mast -->
+    <path d="M-30,-165 L-72,-152 L-30,-142 Z" fill="#b92b27"/>
+
+    <!-- Ornate Wooden Hull -->
+    <path d="M-175,112 Q-20,148 188,108 L142,174 L-144,174 Z" fill="#2c1b14" stroke="#c88a2e" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M-168,118 Q-16,152 178,114" fill="none" stroke="#c88a2e" stroke-width="3" opacity="0.65"/>
+    <!-- Stern cabin lantern -->
+    <circle cx="-154" cy="96" r="8" fill="#ffe194"/>
+    <circle cx="-154" cy="96" r="18" fill="#f09c48" opacity="0.35"/>
+  </g>
+</svg>
