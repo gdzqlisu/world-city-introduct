@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="marbleBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf5eb"/>
+      <stop offset="55%" stop-color="#f0e6d6"/>
+      <stop offset="100%" stop-color="#e3d5be"/>
+    </linearGradient>
+    <radialGradient id="bambooRim" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ecc88a"/>
+      <stop offset="70%" stop-color="#c9934d"/>
+      <stop offset="100%" stop-color="#96652c"/>
+    </radialGradient>
+    <radialGradient id="bambooInside" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#694624"/>
+      <stop offset="100%" stop-color="#452c15"/>
+    </radialGradient>
+    <radialGradient id="harGow" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="68%" stop-color="#f6e6dc"/>
+      <stop offset="100%" stop-color="#e6bfa9"/>
+    </radialGradient>
+    <radialGradient id="teapotBody" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#b55d42"/>
+      <stop offset="55%" stop-color="#873a25"/>
+      <stop offset="100%" stop-color="#542113"/>
+    </radialGradient>
+    <radialGradient id="teaAmber" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#d9892d"/>
+      <stop offset="70%" stop-color="#9a4b15"/>
+      <stop offset="100%" stop-color="#5c2808"/>
+    </radialGradient>
+    <filter id="dropShadow" x="-20%" y="-20%" width="145%" height="145%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#2b1e12" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Xiguan marble tabletop -->
+  <rect width="960" height="600" fill="url(#marbleBg)"/>
+
+  <!-- Subtle marble veining -->
+  <g stroke="#d5c6ae" stroke-width="2" fill="none" opacity="0.55">
+    <path d="M0,180 Q190,140 340,210 T740,160 T960,220"/>
+    <path d="M0,410 Q220,370 430,450 T960,390"/>
+    <path d="M120,0 Q180,190 95,380 T210,600"/>
+    <path d="M680,0 Q620,210 740,420 T690,600"/>
+  </g>
+
+  <!-- Manzhou Chuang stained-glass morning light reflections on top-left -->
+  <g opacity="0.22">
+    <polygon points="0,0 240,0 160,150 0,115" fill="#1d3557"/>
+    <polygon points="240,0 410,0 290,175 160,150" fill="#c88a2e"/>
+    <polygon points="0,115 160,150 95,295 0,255" fill="#2a6f5e"/>
+    <polygon points="160,150 290,175 215,310 95,295" fill="#b92b27"/>
+  </g>
+
+  <!-- Bamboo Steamer 1: Har Gow (Shrimp Dumplings) -->
+  <g transform="translate(260, 290)" filter="url(#dropShadow)">
+    <circle r="138" fill="url(#bambooRim)"/>
+    <circle r="122" fill="url(#bambooInside)"/>
+    <circle r="118" fill="none" stroke="#8a5a28" stroke-width="3" stroke-dasharray="10 6"/>
+    <!-- White steamer liner -->
+    <circle r="112" fill="#efe6d8" opacity="0.9"/>
+    <!-- Three pleated Har Gow -->
+    <g transform="translate(-40, -34) rotate(-18)">
+      <ellipse rx="42" ry="27" fill="url(#harGow)" stroke="#dfc8ba" stroke-width="1.5"/>
+      <path d="M-30,-4 Q-15,-22 0,-6 Q15,-22 30,-4" fill="none" stroke="#d9b5a0" stroke-width="2.2"/>
+      <path d="M-22,2 Q-8,-14 4,-2 Q16,-14 26,4" fill="none" stroke="#e4b099" stroke-width="2"/>
+    </g>
+    <g transform="translate(44, -22) rotate(24)">
+      <ellipse rx="42" ry="27" fill="url(#harGow)" stroke="#dfc8ba" stroke-width="1.5"/>
+      <path d="M-30,-4 Q-15,-22 0,-6 Q15,-22 30,-4" fill="none" stroke="#d9b5a0" stroke-width="2.2"/>
+      <path d="M-22,2 Q-8,-14 4,-2 Q16,-14 26,4" fill="none" stroke="#e4b099" stroke-width="2"/>
+    </g>
+    <g transform="translate(0, 44) rotate(4)">
+      <ellipse rx="43" ry="27" fill="url(#harGow)" stroke="#dfc8ba" stroke-width="1.5"/>
+      <path d="M-30,-4 Q-15,-22 0,-6 Q15,-22 30,-4" fill="none" stroke="#d9b5a0" stroke-width="2.2"/>
+      <path d="M-22,2 Q-8,-14 4,-2 Q16,-14 26,4" fill="none" stroke="#e4b099" stroke-width="2"/>
+    </g>
+    <!-- Inner woven ring highlight -->
+    <circle r="130" fill="none" stroke="#f6dfa8" stroke-opacity="0.55" stroke-width="3"/>
+  </g>
+
+  <!-- Bamboo Steamer 2: Golden Siu Mai with Crab Roe -->
+  <g transform="translate(530, 198)" filter="url(#dropShadow)">
+    <circle r="118" fill="url(#bambooRim)"/>
+    <circle r="103" fill="url(#bambooInside)"/>
+    <circle r="95" fill="#f2e8d9"/>
+    <!-- Four Siu Mai -->
+    <g transform="translate(-34, -30)">
+      <circle r="30" fill="#e8ae41" stroke="#b97b1e" stroke-width="2.5"/>
+      <circle r="22" fill="#f5d17d"/>
+      <circle cx="-4" cy="-3" r="5" fill="#d9532b"/><circle cx="6" cy="2" r="4.5" fill="#e36d2d"/><circle cx="2" cy="-7" r="3.5" fill="#cf3d22"/>
+    </g>
+    <g transform="translate(36, -26)">
+      <circle r="30" fill="#e8ae41" stroke="#b97b1e" stroke-width="2.5"/>
+      <circle r="22" fill="#f5d17d"/>
+      <circle cx="-3" cy="-2" r="5" fill="#d9532b"/><circle cx="5" cy="4" r="4.5" fill="#e36d2d"/><circle cx="4" cy="-6" r="3.5" fill="#cf3d22"/>
+    </g>
+    <g transform="translate(-26, 36)">
+      <circle r="30" fill="#e8ae41" stroke="#b97b1e" stroke-width="2.5"/>
+      <circle r="22" fill="#f5d17d"/>
+      <circle cx="-4" cy="-2" r="5" fill="#d9532b"/><circle cx="6" cy="1" r="4.5" fill="#e36d2d"/><circle cx="0" cy="6" r="3.5" fill="#cf3d22"/>
+    </g>
+    <g transform="translate(38, 34)">
+      <circle r="30" fill="#e8ae41" stroke="#b97b1e" stroke-width="2.5"/>
+      <circle r="22" fill="#f5d17d"/>
+      <circle cx="-2" cy="-4" r="5" fill="#d9532b"/><circle cx="5" cy="3" r="4.5" fill="#e36d2d"/><circle cx="-5" cy="5" r="3.5" fill="#cf3d22"/>
+    </g>
+    <circle r="110" fill="none" stroke="#f6dfa8" stroke-opacity="0.5" stroke-width="2.5"/>
+  </g>
+
+  <!-- Bamboo Steamer 3: Red Rice Noodle Rolls (红米肠) -->
+  <g transform="translate(565, 435)" filter="url(#dropShadow)">
+    <circle r="108" fill="url(#bambooRim)"/>
+    <circle r="94" fill="url(#bambooInside)"/>
+    <circle r="88" fill="#efe6d8"/>
+    <g transform="rotate(-14)">
+      <rect x="-56" y="-42" width="112" height="24" rx="12" fill="#b93232"/>
+      <rect x="-46" y="-36" width="92" height="10" rx="5" fill="#e56b5b" opacity="0.55"/>
+      <rect x="-60" y="-11" width="120" height="24" rx="12" fill="#c23934"/>
+      <rect x="-48" y="-5" width="96" height="10" rx="5" fill="#ee7b68" opacity="0.52"/>
+      <rect x="-52" y="20" width="104" height="24" rx="12" fill="#ad2c2a"/>
+      <rect x="-40" y="26" width="80" height="10" rx="5" fill="#e56b5b" opacity="0.45"/>
+    </g>
+    <!-- Small garnish leaves -->
+    <ellipse cx="42" cy="-38" rx="10" ry="4" transform="rotate(35,42,-38)" fill="#2a6f5e"/>
+    <ellipse cx="-44" cy="38" rx="10" ry="4" transform="rotate(-25,-44,38)" fill="#2a6f5e"/>
+  </g>
+
+  <!-- Plate of fluffy Char Siu Bao (BBQ Pork Buns) -->
+  <g transform="translate(790, 185)" filter="url(#dropShadow)">
+    <circle r="92" fill="#fffdf8" stroke="#1d3557" stroke-width="4"/>
+    <circle r="78" fill="none" stroke="#1d3557" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <g transform="translate(-26, -18)">
+      <circle r="34" fill="#fcf5e8" stroke="#e4d6c0" stroke-width="1.5"/>
+      <path d="M-12,-6 Q0,-18 14,-4 Q2,4 -12,-6 Z" fill="#a83622"/>
+    </g>
+    <g transform="translate(28, 18)">
+      <circle r="35" fill="#fcf5e8" stroke="#e4d6c0" stroke-width="1.5"/>
+      <path d="M-10,-8 Q4,-18 14,-2 Q2,6 -10,-8 Z" fill="#a83622"/>
+    </g>
+  </g>
+
+  <!-- Zisha Clay Teapot & Porcelain Teacups -->
+  <g transform="translate(780, 415)" filter="url(#dropShadow)">
+    <!-- Handle & spout -->
+    <path d="M52,-18 Q98,-20 96,18 Q94,46 50,42" fill="none" stroke="#75301d" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-48,-8 Q-84,-22 -96,-38" fill="none" stroke="#873a25" stroke-width="16" stroke-linecap="round"/>
+    <!-- Body -->
+    <circle r="64" fill="url(#teapotBody)"/>
+    <circle r="28" fill="#6b2a19" stroke="#c88a2e" stroke-opacity="0.45" stroke-width="2"/>
+    <circle r="9" fill="#9c4830"/>
+  </g>
+
+  <!-- Two Porcelain Teacups filled with Amber Pu'er Tea -->
+  <g transform="translate(250, 500)" filter="url(#dropShadow)">
+    <circle r="44" fill="#fffdf8" stroke="#2a6f5e" stroke-width="3"/>
+    <circle r="34" fill="url(#teaAmber)"/>
+    <ellipse cx="-10" cy="-10" rx="12" ry="6" transform="rotate(-30,-10,-10)" fill="#f7ca7c" opacity="0.35"/>
+  </g>
+  <g transform="translate(375, 515)" filter="url(#dropShadow)">
+    <circle r="40" fill="#fffdf8" stroke="#1d3557" stroke-width="3"/>
+    <circle r="30" fill="url(#teaAmber)"/>
+    <ellipse cx="-8" cy="-9" rx="10" ry="5" transform="rotate(-30,-8,-9)" fill="#f7ca7c" opacity="0.35"/>
+  </g>
+
+  <!-- Wooden Chopsticks resting neatly -->
+  <g transform="translate(110, 460) rotate(-32)" filter="url(#dropShadow)">
+    <rect x="0" y="0" width="230" height="8" rx="4" fill="#59351e"/>
+    <rect x="0" y="16" width="230" height="8" rx="4" fill="#693e23"/>
+    <rect x="195" y="0" width="35" height="8" rx="3" fill="#c88a2e"/>
+    <rect x="195" y="16" width="35" height="8" rx="3" fill="#c88a2e"/>
+  </g>
+
+  <!-- Gentle Steam Wisps -->
+  <g stroke="#fffdf8" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.5">
+    <path d="M235,130 Q218,95 240,68"/>
+    <path d="M285,120 Q302,88 282,58"/>
+    <path d="M518,68 Q502,42 522,22"/>
+  </g>
+</svg>
