@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shenzhen · 深圳 — City of Innovation, Reform &amp; Coastal Mountains</title>
+  <meta name="description" content="Explore Shenzhen, China: great tech companies (Huawei, Tencent, BYD, DJI, Ping An), famous figures (Deng Xiaoping, Ren Zhengfei, Ma Huateng, Wang Chuanfu, Yuan Geng), coastal scenic spots, food, and an animated visit guide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shenzhen.css">
+</head>
+<body>
+  <div class="sz-spectrum-bar" aria-hidden="true">
+    <span class="sz-blue"></span>
+    <span class="sz-cyan"></span>
+    <span class="sz-mint"></span>
+    <span class="sz-blue"></span>
+    <span class="sz-cyan"></span>
+    <span class="sz-mint"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shenzhen Home">
+        <span class="seal-stamp-sz" aria-hidden="true" data-sz-i18n="nav.sealChar">鹏</span>
+        <span class="brand-text">
+          <span class="brand-main" data-sz-i18n="nav.brandMain">Shenzhen</span>
+          <span class="brand-sub" data-sz-i18n="nav.brandSub">深圳 · 鹏城</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#companies" class="nav-link" data-sz-i18n="nav.companies">Great Companies</a>
+        <a href="#people" class="nav-link" data-sz-i18n="nav.people">Famous People</a>
+        <a href="#spots" class="nav-link" data-sz-i18n="nav.spots">Scenic Spots</a>
+        <a href="#food" class="nav-link" data-sz-i18n="nav.food">Food</a>
+        <a href="#cards" class="nav-link" data-sz-i18n="nav.cards">City Cards</a>
+        <a href="#visit" class="nav-link" data-sz-i18n="nav.visit">How to Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html" class="back-map-link" data-sz-i18n="nav.backToMap">← China Map</a>
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language to Chinese">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
+          </svg>
+          <span id="langToggleText">中文</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-label="Welcome to Shenzhen">
+      <div class="hero-media">
+        <img src="assets/photos/sz-hero-skyline.jpg" alt="Shenzhen Futian skyline and Ping An Finance Centre rising above lush green parkland" class="hero-img">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <aside class="hero-ribbon" aria-hidden="true">
+        <span class="hero-ribbon-text" data-sz-i18n="hero.ribbonText">敢闯敢试 · 创新之都 · 山海鹏城</span>
+        <span class="seal-stamp-sz seal-stamp-sm">深</span>
+      </aside>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" data-sz-i18n="hero.eyebrow">China's Reform Miracle &amp; Global Tech Capital</p>
+          <h1 class="hero-title" data-sz-i18n="hero.title">Shenzhen: From Fishing Village to Future City</h1>
+          <p class="hero-subtitle" data-sz-i18n="hero.subtitle">
+            Born as China's first Special Economic Zone in 1980, Shenzhen ('City of the Peng Bird') pairs soaring skyscrapers and world-changing tech titans like Huawei and Tencent with 1,300+ lush coastal parks and Deng Xiaoping's enduring Reform legacy.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#companies" class="btn btn-primary" data-sz-i18n="hero.ctaPrimary">Explore Great Companies</a>
+            <a href="#visit" class="btn btn-ghost" data-sz-i18n="hero.ctaSecondary">Animated Visit Guide</a>
+          </div>
+        </div>
+
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+    </section>
+
+    <div class="coastal-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path d="M0,48 L0,24 Q240,0 480,24 T960,24 T1440,24 L1440,48 Z" fill="currentColor"></path>
+      </svg>
+    </div>
+
+    <!-- Section 1: Great Companies of Shenzhen -->
+    <section class="section section-alabaster" id="companies">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-sz-i18n="sections.companies.eyebrow">科创之都 · Global Innovation Titans</p>
+          <h2 class="section-title" data-sz-i18n="sections.companies.title">Great Companies of Shenzhen</h2>
+          <p class="section-subtitle" data-sz-i18n="sections.companies.subtitle">
+            Few cities on Earth have birthed so many industry-defining giants in four decades. Click any company card to explore its founding story, breakthroughs, and how visitors can see its landmark headquarters.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="companyFilters" role="tablist" aria-label="Filter Shenzhen companies"></div>
+        <div class="card-grid three-grid" id="companyGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Famous People (Midnight Section featuring Deng Xiaoping) -->
+    <section class="section section-midnight" id="people">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow eyebrow-gold" data-sz-i18n="sections.people.eyebrow">鹏城人物 · Architects of the Miracle</p>
+          <h2 class="section-title title-light" data-sz-i18n="sections.people.title">Famous People of Shenzhen</h2>
+          <p class="section-subtitle subtitle-light" data-sz-i18n="sections.people.subtitle">
+            From Deng Xiaoping, whose bold vision sparked China's Reform and Opening-Up, to pioneering founders like Ren Zhengfei, Ma Huateng, Wang Chuanfu, and Yuan Geng — click any card for their story and memorial site.
+          </p>
+        </div>
+
+        <div class="card-grid three-grid" id="peopleGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Scenic Spots -->
+    <section class="section section-mist" id="spots">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-sz-i18n="sections.spots.eyebrow">山海鹏城 · Skyscrapers Meet the Sea</p>
+          <h2 class="section-title" data-sz-i18n="sections.spots.title">Iconic Scenic Spots</h2>
+          <p class="section-subtitle" data-sz-i18n="sections.spots.subtitle">
+            Climb Lianhuashan Park to overlook Futian's futuristic skyline, cycle 15 km along Shenzhen Bay beside migrating birds, or step inside 1,700-year-old Nantou Ancient City.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="spotFilters" role="tablist" aria-label="Filter Shenzhen spots"></div>
+        <div class="card-grid three-grid" id="spotGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Shenzhen Food -->
+    <section class="section section-alabaster" id="food">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-sz-i18n="sections.food.eyebrow">鹏城风味 · Migrant Melting-Pot Flavors</p>
+          <h2 class="section-title" data-sz-i18n="sections.food.title">What to Eat in Shenzhen</h2>
+          <p class="section-subtitle" data-sz-i18n="sections.food.subtitle">
+            As a young city built by dreamers from every province, Shenzhen blends coastal Cantonese specialties with nationwide favorites — click any dish for its local tasting guide.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="foodFilters" role="tablist" aria-label="Filter Shenzhen foods"></div>
+        <div class="card-grid food-grid" id="foodGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Business Cards -->
+    <section class="section section-mist" id="cards">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-sz-i18n="sections.cards.eyebrow">城市名片 · Spirit of the Peng Bird</p>
+          <h2 class="section-title" data-sz-i18n="sections.cards.title">Shenzhen's Business Cards</h2>
+          <p class="section-subtitle" data-sz-i18n="sections.cards.subtitle">
+            Why do millions of young creators call Shenzhen home? Click any card to discover the city's famous slogans, hardware markets, and coastal ease.
+          </p>
+        </div>
+
+        <div class="card-grid three-grid" id="businessGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: How to Visit (Animated Journey Stage) -->
+    <section class="section section-alabaster" id="visit">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-sz-i18n="sections.visit.eyebrow">漫游指南 · Vivid Animated Shenzhen Route</p>
+          <h2 class="section-title" data-sz-i18n="sections.visit.title">How to Visit Shenzhen</h2>
+          <p class="section-subtitle" data-sz-i18n="sections.visit.subtitle">
+            Press Play or click any landmark stop along the bay to watch the animated Shenzhen Metro glide from Lianhuashan Park and tech campuses to the glowing Futian skyline!
+          </p>
+        </div>
+
+        <div class="itinerary-shell">
+          <div class="itinerary-top">
+            <h3 class="subsection-title" data-sz-i18n="sections.visit.itineraryTitle">Interactive Animated Itinerary</h3>
+            <div class="filter-bar compact-filters" id="itineraryTabs" role="tablist" aria-label="Choose trip length"></div>
+          </div>
+
+          <div class="journey-stage" id="journeyStage" data-phase="morning"></div>
+          <div id="itineraryContent" aria-live="polite"></div>
+        </div>
+
+        <div class="tips-block">
+          <h3 class="subsection-title" data-sz-i18n="sections.visit.tipsTitle">Practical Travel Tips</h3>
+          <div class="tips-grid" id="tipsGrid"></div>
+        </div>
+
+        <div class="phrases-block">
+          <div class="phrases-header">
+            <h3 class="subsection-title" data-sz-i18n="sections.visit.phrasesTitle">Local Shenzhen Expressions</h3>
+            <p class="phrases-subtitle" data-sz-i18n="sections.visit.phrasesSubtitle">
+              Mandarin is the universal everyday language in Shenzhen alongside Cantonese heritage — try these signature local phrases!
+            </p>
+          </div>
+          <div class="phrases-grid" id="phrasesGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-closing-row">
+          <span class="seal-stamp-sz seal-stamp-lg" aria-hidden="true">鹏</span>
+          <div>
+            <p class="footer-closing-zh" data-sz-i18n="footer.closingChinese">来了就是深圳人</p>
+            <p class="footer-closing-en" data-sz-i18n="footer.closingEnglish">Welcome to Shenzhen — where the future meets the sea.</p>
+          </div>
+        </div>
+        <p class="footer-tagline" data-sz-i18n="footer.tagline">
+          Celebrating Shenzhen's Reform spirit, global tech titans, Deng Xiaoping's legacy, coastal parks, and vibrant migrant flavors.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-sz-i18n="footer.quickNavTitle">Explore</h4>
+        <ul>
+          <li><a href="#companies" data-sz-i18n="nav.companies">Great Companies</a></li>
+          <li><a href="#people" data-sz-i18n="nav.people">Famous People</a></li>
+          <li><a href="#spots" data-sz-i18n="nav.spots">Scenic Spots</a></li>
+          <li><a href="#food" data-sz-i18n="nav.food">Food</a></li>
+          <li><a href="#visit" data-sz-i18n="nav.visit">How to Visit</a></li>
+          <li><a href="index.html" data-sz-i18n="footer.backToMap">← China Map</a></li>
+          <li><a href="guangzhou.html" data-sz-i18n="footer.exploreGuangzhou">Explore Guangzhou →</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-sz-i18n="footer.note">Coastal Tech Palette: Deep Bay Midnight · Electric Cyan · Innovation Blue · Reform Sunrise Gold. Real photos sourced from Wikimedia Commons.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top" data-sz-i18n="footer.backToTop">↑ Top</a>
+    </div>
+  </footer>
+
+  <!-- Unified Accessible Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle" hidden>
+    <div class="modal-dialog" role="document">
+      <div class="sz-spectrum-bar" aria-hidden="true">
+        <span class="sz-blue"></span><span class="sz-cyan"></span><span class="sz-mint"></span>
+        <span class="sz-blue"></span><span class="sz-cyan"></span><span class="sz-mint"></span>
+      </div>
+      <button type="button" class="modal-close" id="detailModalClose" aria-label="Close details">&times;</button>
+      <div id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <script src="shenzhen-data.js"></script>
+  <script src="shenzhen-app.js"></script>
+</body>
+</html>
