@@ -7,6 +7,7 @@ window.GZ_DATA = {
       brandMain: "Guangzhou",
       brandSub: "广州 · 羊城",
       sealChar: "穗",
+      backToMap: "← China Map",
       food: "Food",
       spots: "Scenic Spots",
       history: "History",
@@ -999,6 +1000,7 @@ window.GZ_DATA = {
       closingEnglish: "See you in Guangzhou — let's share a pot of tea someday.",
       tagline: "A heartfelt city introduction celebrating Cantonese cuisine, Lingnan heritage, famous Guangzhou figures, scenic landmarks, and 2,200 years of open maritime trade.",
       quickNavTitle: "Explore",
+      exploreShenzhen: "Explore Shenzhen →",
       note: "Lingnan Palette: Kapok Red · Manzhou Cobalt · Lingnan Jade · Amber Glass. Authentic photographs sourced from Wikimedia Commons under open licenses.",
       backToTop: "↑ Top"
     }
@@ -1010,6 +1012,7 @@ window.GZ_DATA = {
       brandMain: "广州",
       brandSub: "Guangzhou · 羊城",
       sealChar: "穗",
+      backToMap: "← 中国地图",
       food: "食在广州",
       spots: "羊城名胜",
       history: "千年商都",
@@ -2002,6 +2005,7 @@ window.GZ_DATA = {
       closingEnglish: "欢迎来广州——改天一起叹一壶热茶。",
       tagline: "致敬广府烟火、岭南工艺、羊城名人、山水地标与两千两百余年不断代的海上丝绸商都。",
       quickNavTitle: "快速导航",
+      exploreShenzhen: "探索深圳 →",
       note: "岭南配色灵感源自满洲窗：木棉红 · 满洲钴蓝 · 岭南翠绿 · 琥珀流金。真实城市与美食照片源自 Wikimedia Commons 开放共享图库。",
       backToTop: "↑ 返回顶部"
     }
