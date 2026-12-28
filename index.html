@@ -3,339 +3,178 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guangzhou · 广州 — City of Flowers, Gastronomy &amp; Millennium Trade</title>
-  <meta name="description" content="Discover Guangzhou (Canton), China: iconic Cantonese morning tea and roast goose, Canton Tower and Baiyun Mountain, 2,200 years of Maritime Silk Road commerce, famous people like Sun Yat-sen and Xian Xinghai, Lingnan culture, and an animated visitor journey.">
+  <title>World City Introduction · China Cities Map</title>
+  <meta name="description" content="Interactive China City Introduction Map: click highlighted cities Guangzhou and Shenzhen to explore authentic food, scenic spots, history, great companies, famous people, and animated visit guides.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="china-map.css">
 </head>
 <body>
-  <!-- Subtle Manzhou Chuang (满洲窗) stained-glass top bar -->
-  <div class="manzhou-bar" aria-hidden="true">
-    <span class="mz-red"></span>
-    <span class="mz-amber"></span>
-    <span class="mz-cobalt"></span>
-    <span class="mz-jade"></span>
-    <span class="mz-red"></span>
-    <span class="mz-amber"></span>
-    <span class="mz-cobalt"></span>
-    <span class="mz-jade"></span>
+  <div class="atlas-top-bar" aria-hidden="true">
+    <span class="ab-red"></span>
+    <span class="ab-gold"></span>
+    <span class="ab-cyan"></span>
+    <span class="ab-red"></span>
+    <span class="ab-gold"></span>
+    <span class="ab-cyan"></span>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Guangzhou Home">
-        <span class="seal-stamp" aria-hidden="true" data-i18n="nav.sealChar">穗</span>
-        <span class="brand-text">
-          <span class="brand-main" data-i18n="nav.brandMain">Guangzhou</span>
-          <span class="brand-sub" data-i18n="nav.brandSub">广州 · 羊城</span>
+  <header class="atlas-header">
+    <div class="container atlas-header-inner">
+      <a href="index.html" class="atlas-brand">
+        <span class="atlas-seal" aria-hidden="true">华</span>
+        <span>
+          <span class="atlas-brand-main" data-atlas-i18n="brandMain">China City Atlas</span>
+          <span class="atlas-brand-sub" data-atlas-i18n="brandSub">中国城市巡礼 · World City Intro</span>
         </span>
       </a>
 
-      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
-        <a href="#food" class="nav-link" data-i18n="nav.food">Food</a>
-        <a href="#spots" class="nav-link" data-i18n="nav.spots">Scenic Spots</a>
-        <a href="#history" class="nav-link" data-i18n="nav.history">History</a>
-        <a href="#people" class="nav-link" data-i18n="nav.people">Famous People</a>
-        <a href="#cards" class="nav-link" data-i18n="nav.cards">City Cards</a>
-        <a href="#visit" class="nav-link" data-i18n="nav.visit">How to Visit</a>
+      <nav class="atlas-nav-links" aria-label="Featured cities">
+        <a href="guangzhou.html" class="atlas-nav-pill gz" data-atlas-i18n="navGz">Guangzhou 广州</a>
+        <a href="shenzhen.html" class="atlas-nav-pill sz" data-atlas-i18n="navSz">Shenzhen 深圳</a>
       </nav>
 
-      <div class="header-actions">
-        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language to Chinese">
-          <svg class="icon-globe" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="9"></circle>
-            <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
-          </svg>
-          <span id="langToggleText">中文</span>
-        </button>
-
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
+      <button type="button" class="lang-btn" id="atlasLangToggle" aria-label="Switch language">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
+        </svg>
+        <span data-atlas-i18n="langToggle">中文</span>
+      </button>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero Section -->
-    <section class="hero" aria-label="Welcome to Guangzhou">
-      <div class="hero-media">
-        <img src="assets/photos/hero-guangzhou-skyline.jpg" alt="Guangzhou Zhujiang New Town skyline rising beside the Pearl River" class="hero-img">
-        <div class="hero-overlay"></div>
-      </div>
-
-      <!-- Vertical Chinese Seal Ribbon (desktop accent) -->
-      <aside class="hero-ribbon" aria-hidden="true">
-        <span class="hero-ribbon-text" data-i18n="hero.ribbonText">食在广州 · 千年商都 · 花城羊城</span>
-        <span class="seal-stamp seal-stamp-sm">粤</span>
-      </aside>
-
-      <div class="container hero-content">
-        <div class="hero-copy">
-          <p class="hero-eyebrow" data-i18n="hero.eyebrow">Welcome to South China's Living Heritage</p>
-          <h1 class="hero-title" data-i18n="hero.title">Guangzhou: Where Every Alley Tastes Like Home</h1>
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
-            Known for over 2,200 years as the Millennium Commercial City, the City of Five Rams, and the Flower City — discover how to eat like a local, wander beneath Lingnan wok-ear gables, meet Guangzhou's historical icons, and trace the Maritime Silk Road.
-          </p>
-          <div class="hero-cta-row">
-            <a href="#food" class="btn btn-primary" data-i18n="hero.ctaPrimary">Explore Cantonese Food</a>
-            <a href="#visit" class="btn btn-ghost" data-i18n="hero.ctaSecondary">Animated Visit Guide</a>
-          </div>
-        </div>
-
-        <div class="hero-stats" id="heroStats" aria-label="Key Guangzhou highlights"></div>
-      </div>
+  <main class="container">
+    <section class="atlas-hero">
+      <p class="atlas-eyebrow" data-atlas-i18n="eyebrow">Interactive China Travel &amp; Culture Map</p>
+      <h1 class="atlas-title" data-atlas-i18n="title">Explore China's Iconic Cities</h1>
+      <p class="atlas-subtitle" data-atlas-i18n="subtitle">
+        Hover over any highlighted beacon on the map to preview the city, or click directly to enter its dedicated guide — featuring local food, scenic spots, history, great companies, famous people, and animated visit routes.
+      </p>
     </section>
 
-    <!-- Lingnan Wok-Ear Roofline Divider -->
-    <div class="lingnan-divider divider-to-ivory" aria-hidden="true">
-      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
-        <path d="M0,48 L0,30 L120,30 Q145,8 170,30 L290,30 Q315,6 340,30 L480,30 L480,18 Q505,0 530,18 L530,30 L690,30 Q720,4 750,30 L910,30 L910,18 Q935,0 960,18 L960,30 L1100,30 Q1125,6 1150,30 L1270,30 Q1295,8 1320,30 L1440,30 L1440,48 Z" fill="currentColor"></path>
-      </svg>
-    </div>
-
-    <!-- Section 1: Food (食在广州) -->
-    <section class="section section-ivory" id="food">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="sections.food.eyebrow">食在广州 · Born in Canton</p>
-          <h2 class="section-title" data-i18n="sections.food.title">Culinary Soul of Guangzhou</h2>
-          <p class="section-subtitle" data-i18n="sections.food.subtitle">
-            From unhurried Morning Tea (Yum Cha) with friends to crackling mahogany Roast Goose, click any dish card to see its full local tasting guide, signature bites, and Cantonese ordering phrase.
-          </p>
+    <section class="atlas-workspace" aria-label="Interactive China Map and City Preview">
+      <!-- Interactive SVG Map of China -->
+      <div class="map-panel">
+        <div class="map-legend">
+          <strong data-atlas-i18n="legendTitle" style="color:#f5f2eb;">Highlighted Cities (Click to Open)</strong>
+          <div class="legend-items">
+            <span class="legend-item"><span class="dot-gz"></span> <span data-atlas-i18n="legendGz">Guangzhou (Lingnan Capital)</span></span>
+            <span class="legend-item"><span class="dot-sz"></span> <span data-atlas-i18n="legendSz">Shenzhen (Tech &amp; Coastal Bay)</span></span>
+            <span class="legend-item"><span class="dot-soon"></span> <span data-atlas-i18n="legendSoon">More Cities Coming Soon</span></span>
+          </div>
         </div>
 
-        <div class="filter-bar reveal" id="foodFilters" role="tablist" aria-label="Filter Cantonese foods"></div>
-        <div class="card-grid food-grid" id="foodGrid"></div>
+        <svg class="china-map-svg" viewBox="0 0 820 600" role="img" aria-label="Map of China highlighting Guangzhou and Shenzhen">
+          <defs>
+            <radialGradient id="chinaLandGrad" cx="56%" cy="54%" r="60%">
+              <stop offset="0%" stop-color="#223b63"/>
+              <stop offset="65%" stop-color="#192c4c"/>
+              <stop offset="100%" stop-color="#13223b"/>
+            </radialGradient>
+            <radialGradient id="gbaGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00b4d8" stop-opacity="0.35"/>
+              <stop offset="55%" stop-color="#c93b35" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#0b1526" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
 
-        <!-- Interactive 4-Step Morning Tea (Yum Cha) Ritual Guide -->
-        <div class="yumcha-panel reveal">
-          <div class="manzhou-accent-strip" aria-hidden="true">
-            <span class="mz-red"></span>
-            <span class="mz-amber"></span>
-            <span class="mz-jade"></span>
-            <span class="mz-cobalt"></span>
-          </div>
-          <div class="yumcha-header">
-            <div>
-              <span class="yumcha-badge">饮茶礼仪 · YUM CHA</span>
-              <h3 class="yumcha-title" data-i18n="sections.food.yumChaTitle">How to Enjoy Morning Tea (Yum Cha / 早茶)</h3>
-              <p class="yumcha-subtitle" data-i18n="sections.food.yumChaSubtitle">
-                First time in a Cantonese teahouse? Follow these four authentic local rituals to dine like you grew up in Xiguan.
-              </p>
-            </div>
-          </div>
+          <!-- Subtle cartographic grid lines -->
+          <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+            <line x1="0" y1="150" x2="820" y2="150"/>
+            <line x1="0" y1="300" x2="820" y2="300"/>
+            <line x1="0" y1="450" x2="820" y2="450"/>
+            <line x1="205" y1="0" x2="205" y2="600"/>
+            <line x1="410" y1="0" x2="410" y2="600"/>
+            <line x1="615" y1="0" x2="615" y2="600"/>
+          </g>
 
-          <div class="yumcha-steps" id="yumChaSteps" role="tablist" aria-label="Morning Tea etiquette steps"></div>
-          <div class="yumcha-detail" id="yumChaDetail" aria-live="polite"></div>
-        </div>
+          <!-- Mainland China Silhouette -->
+          <path d="M 105,212 L 152,175 L 188,186 L 236,160 L 298,162 L 352,188 L 418,175 L 472,140 L 520,104 L 568,78 L 620,62 L 680,78 L 748,108 L 732,148 L 690,175 L 664,218 L 622,222 L 598,205 L 575,232 L 612,248 L 634,262 L 614,282 L 590,278 L 618,308 L 642,354 L 646,388 L 628,422 L 605,452 L 574,478 L 538,494 L 494,504 L 456,522 L 424,518 L 390,542 L 350,536 L 315,508 L 278,490 L 234,462 L 178,434 L 122,395 L 82,346 L 60,295 L 72,248 Z"
+            fill="url(#chinaLandGrad)" stroke="#4c74a8" stroke-width="2" stroke-linejoin="round"/>
+
+          <!-- Yangtze & Yellow River delicate lines -->
+          <path d="M 270,315 Q 360,342 445,358 T 585,352 L 636,356" fill="none" stroke="rgba(124,232,255,0.2)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M 305,260 Q 380,224 445,254 T 555,256" fill="none" stroke="rgba(230,180,80,0.2)" stroke-width="1.8" stroke-linecap="round"/>
+
+          <!-- Hainan Island -->
+          <path d="M 454,548 Q 474,536 490,548 Q 488,572 466,574 Q 450,568 454,548 Z"
+            fill="url(#chinaLandGrad)" stroke="#4c74a8" stroke-width="1.6"/>
+
+          <!-- Taiwan Island -->
+          <path d="M 658,432 Q 672,424 676,448 Q 672,478 656,486 Q 646,464 658,432 Z"
+            fill="url(#chinaLandGrad)" stroke="#4c74a8" stroke-width="1.6"/>
+
+          <!-- Dimmed "Coming Soon" Major Chinese Cities -->
+          <g opacity="0.62">
+            <circle cx="566" cy="212" r="4.5" fill="#9eb0c9"/>
+            <text class="soon-label" x="576" y="216" data-map-label="bj">Beijing</text>
+
+            <circle cx="640" cy="356" r="4.5" fill="#9eb0c9"/>
+            <text class="soon-label" x="650" y="360" data-map-label="sh">Shanghai</text>
+
+            <circle cx="624" cy="378" r="4" fill="#9eb0c9"/>
+            <text class="soon-label" x="634" y="383" data-map-label="hz">Hangzhou</text>
+
+            <circle cx="458" cy="316" r="4.5" fill="#9eb0c9"/>
+            <text class="soon-label" x="468" y="320" data-map-label="xa">Xi'an</text>
+
+            <circle cx="386" cy="382" r="4.5" fill="#9eb0c9"/>
+            <text class="soon-label" x="396" y="386" data-map-label="cd">Chengdu</text>
+          </g>
+
+          <!-- Greater Bay Area Glow Halo on Mainland Coast -->
+          <circle cx="526" cy="496" r="42" fill="url(#gbaGlow)"/>
+
+          <!-- Main Map Beacons for Guangzhou & Shenzhen -->
+          <g class="city-beacon" data-city-beacon="guangzhou" role="button" tabindex="0" aria-label="Open Guangzhou City Guide">
+            <circle class="beacon-ring" cx="516" cy="486" r="10" fill="none" stroke="#ff6b66" stroke-width="2.2"/>
+            <circle class="beacon-core" cx="516" cy="486" r="7.5" fill="#c93b35" stroke="#fffdf8" stroke-width="2"/>
+            <text class="beacon-label" x="498" y="476" text-anchor="end" data-map-label="gz">Guangzhou</text>
+          </g>
+
+          <g class="city-beacon" data-city-beacon="shenzhen" role="button" tabindex="0" aria-label="Open Shenzhen City Guide">
+            <circle class="beacon-ring" cx="534" cy="501" r="10" fill="none" stroke="#00b4d8" stroke-width="2.2"/>
+            <circle class="beacon-core" cx="534" cy="501" r="7.5" fill="#00b4d8" stroke="#fffdf8" stroke-width="2"/>
+            <text class="beacon-label" x="550" y="514" text-anchor="start" data-map-label="sz">Shenzhen</text>
+          </g>
+
+          <!-- Zoomed Greater Bay Area Callout Box (bottom-right, makes clicking effortless!) -->
+          <line x1="546" y1="504" x2="672" y2="514" stroke="rgba(230,180,80,0.45)" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <g transform="translate(650, 492)">
+            <rect x="0" y="0" width="154" height="92" rx="14" fill="rgba(11,21,38,0.88)" stroke="rgba(230,180,80,0.48)" stroke-width="1.5"/>
+            <text x="12" y="20" font-size="10" font-weight="700" fill="#e6b450" data-atlas-i18n="gbaZoomLabel">Greater Bay Area Zoom</text>
+
+            <g class="city-beacon" data-city-beacon="guangzhou" role="button" tabindex="0" aria-label="Guangzhou Detail">
+              <circle class="beacon-core" cx="26" cy="44" r="7" fill="#c93b35" stroke="#fffdf8" stroke-width="1.8"/>
+              <text class="beacon-label" x="40" y="48" font-size="12" data-map-label="gz">Guangzhou</text>
+            </g>
+
+            <g class="city-beacon" data-city-beacon="shenzhen" role="button" tabindex="0" aria-label="Shenzhen Detail">
+              <circle class="beacon-core" cx="26" cy="72" r="7" fill="#00b4d8" stroke="#fffdf8" stroke-width="1.8"/>
+              <text class="beacon-label" x="40" y="76" font-size="12" data-map-label="sz">Shenzhen</text>
+            </g>
+          </g>
+        </svg>
       </div>
+
+      <!-- Live Interactive City Preview Panel -->
+      <aside class="preview-panel" id="previewPanel" aria-live="polite"></aside>
     </section>
 
-    <!-- Geometric Manzhou Stained-Glass Band -->
-    <div class="manzhou-divider" aria-hidden="true">
-      <div class="manzhou-pattern"></div>
-    </div>
-
-    <!-- Section 2: Scenic Spots (羊城名胜) -->
-    <section class="section section-linen" id="spots">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="sections.spots.eyebrow">羊城八景 · Skylines to Silk Alleys</p>
-          <h2 class="section-title" data-i18n="sections.spots.title">Iconic Scenic Spots</h2>
-          <p class="section-subtitle" data-i18n="sections.spots.subtitle">
-            Stand beneath the glowing curves of 'Little Slender Waist,' breathe mountain mist over Baiyun Ridge, and step inside century-old Lingnan clan halls illuminated by stained glass.
-          </p>
-        </div>
-
-        <div class="filter-bar reveal" id="spotFilters" role="tablist" aria-label="Filter scenic spots"></div>
-        <div class="card-grid spot-grid" id="spotGrid"></div>
-      </div>
-    </section>
-
-    <!-- Section 3: History — Millennium Commercial City (千年商都) -->
-    <section class="section section-lacquer" id="history">
-      <div class="container">
-        <div class="history-intro reveal">
-          <div class="history-intro-copy">
-            <p class="section-eyebrow eyebrow-gold" data-i18n="sections.history.eyebrow">千年商都 · 2,200 Years Open to the World</p>
-            <h2 class="section-title title-light" data-i18n="sections.history.title">A Millennium Commercial City</h2>
-            <p class="section-subtitle subtitle-light" data-i18n="sections.history.subtitle">
-              Unlike many ancient capitals that turned inward, Guangzhou has traded across the South China Sea without interruption for more than two millennia — from the Nanyue Kingdom and Maritime Silk Road to the Thirteen Factories and today's Canton Fair.
-            </p>
-          </div>
-          <div class="history-hero-frame">
-            <img src="assets/photos/history-thirteen-factories.jpg" alt="Historic 19th-century painting of the Canton Thirteen Factories waterfront along the Pearl River" class="history-img">
-            <div class="history-frame-caption">
-              <span class="seal-stamp seal-stamp-xs" aria-hidden="true">商</span>
-              <span data-i18n="sections.history.frameCaption">Canton · Historic Thirteen Factories Waterfront (19th-century painting)</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-shell reveal">
-          <div class="timeline-tabs" id="historyTabs" role="tablist" aria-label="Guangzhou commercial history eras"></div>
-          <div class="timeline-detail" id="historyDetail" aria-live="polite"></div>
-        </div>
-
-        <div class="history-walk reveal">
-          <div class="history-walk-header">
-            <h3 class="walk-title" data-i18n="sections.history.walkTitle">Learn 2,200 Years in One Walking Route</h3>
-            <p class="walk-subtitle" data-i18n="sections.history.walkSubtitle">
-              Start at dawn on Yuexiu Hill and finish by the Pearl River. In half a day you can literally walk across centuries of Cantonese history.
-            </p>
-          </div>
-          <div class="walk-grid" id="historyWalkGrid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Wok-Ear Roof Divider back to Ivory -->
-    <div class="lingnan-divider divider-lacquer-to-ivory" aria-hidden="true">
-      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
-        <path d="M0,48 L0,28 Q120,2 240,28 L360,28 Q480,6 600,28 L720,28 Q840,0 960,28 L1080,28 Q1200,6 1320,28 L1440,28 L1440,48 Z" fill="currentColor"></path>
-      </svg>
-    </div>
-
-    <!-- Section 4: Famous People of Guangzhou (羊城名人) -->
-    <section class="section section-ivory" id="people">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="sections.people.eyebrow">羊城名人 · Minds &amp; Icons of Canton</p>
-          <h2 class="section-title" data-i18n="sections.people.title">Famous People of Guangzhou</h2>
-          <p class="section-subtitle" data-i18n="sections.people.subtitle">
-            Revolutionaries, composers, railway pioneers, martial arts legends, Cantonese opera masters, and medical heroes — discover the remarkable figures shaped by Guangzhou and where you can visit their memorials today.
-          </p>
-        </div>
-
-        <div class="card-grid people-grid" id="peopleGrid"></div>
-      </div>
-    </section>
-
-    <!-- Geometric Manzhou Band -->
-    <div class="manzhou-divider" aria-hidden="true">
-      <div class="manzhou-pattern"></div>
-    </div>
-
-    <!-- Section 5: Other City Business Cards (城市名片) -->
-    <section class="section section-linen" id="cards">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="sections.cards.eyebrow">城市名片 · Beyond Food &amp; Views</p>
-          <h2 class="section-title" data-i18n="sections.cards.title">Guangzhou's Business Cards</h2>
-          <p class="section-subtitle" data-i18n="sections.cards.subtitle">
-            Ask a local what makes Guangzhou unforgettable and they will tell you about blooming flower markets, warm greetings in flip-flops, and a city that never stops welcoming travelers. Click any card for the full story.
-          </p>
-        </div>
-
-        <div class="card-grid business-grid" id="businessGrid"></div>
-      </div>
-    </section>
-
-    <!-- Section 6: How to Visit (漫游指南 — Vivid Animated Journey Stage) -->
-    <section class="section section-ivory" id="visit">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="sections.visit.eyebrow">漫游指南 · Vivid Animated City Route</p>
-          <h2 class="section-title" data-i18n="sections.visit.title">How to Visit Guangzhou</h2>
-          <p class="section-subtitle" data-i18n="sections.visit.subtitle">
-            Watch the day unfold from Xiguan morning tea to glowing Pearl River twilight — press Play or click any landmark stop to glide the animated Guangzhou tram across the city!
-          </p>
-        </div>
-
-        <!-- Interactive Animated Journey Stage + Itinerary Switcher -->
-        <div class="itinerary-shell reveal">
-          <div class="itinerary-top">
-            <h3 class="subsection-title" data-i18n="sections.visit.itineraryTitle">Interactive Animated Itinerary</h3>
-            <div class="filter-bar compact-filters" id="itineraryTabs" role="tablist" aria-label="Choose trip length"></div>
-          </div>
-
-          <!-- Vivid Animated Guangzhou Tram & Pearl River Route Stage -->
-          <div class="journey-stage" id="journeyStage" data-phase="morning"></div>
-
-          <div class="itinerary-content" id="itineraryContent" aria-live="polite"></div>
-        </div>
-
-        <!-- Practical Tips -->
-        <div class="tips-block reveal">
-          <h3 class="subsection-title" data-i18n="sections.visit.tipsTitle">Practical Travel Tips</h3>
-          <div class="tips-grid" id="tipsGrid"></div>
-        </div>
-
-        <!-- Speak a Little Cantonese -->
-        <div class="phrases-block reveal">
-          <div class="phrases-header">
-            <h3 class="subsection-title" data-i18n="sections.visit.phrasesTitle">Speak a Little Cantonese</h3>
-            <p class="phrases-subtitle" data-i18n="sections.visit.phrasesSubtitle">
-              Most locals speak Mandarin and many younger residents speak English, yet greeting someone with a single warm Cantonese word instantly brings a smile.
-            </p>
-          </div>
-          <div class="phrases-grid" id="phrasesGrid"></div>
-        </div>
-      </div>
+    <!-- Featured Cities Side-by-Side Comparison -->
+    <section class="cities-section" aria-label="Featured Chinese Cities">
+      <h2 class="cities-heading" data-atlas-i18n="featuredHeading">Featured City Guides</h2>
+      <div class="cities-grid" id="featuredCitiesGrid"></div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="footer-wok-edge footer-edge-ivory" aria-hidden="true">
-      <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
-        <path d="M0,44 L0,26 Q180,2 360,26 Q540,4 720,26 Q900,2 1080,26 Q1260,4 1440,26 L1440,44 Z" fill="currentColor"></path>
-      </svg>
-    </div>
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <div class="footer-closing-row">
-          <span class="seal-stamp seal-stamp-lg" aria-hidden="true">穗</span>
-          <div>
-            <p class="footer-closing-zh" data-i18n="footer.closingChinese">得闲饮茶</p>
-            <p class="footer-closing-en" data-i18n="footer.closingEnglish">See you in Guangzhou — let's share a pot of tea someday.</p>
-          </div>
-        </div>
-        <p class="footer-tagline" data-i18n="footer.tagline">
-          A heartfelt city introduction celebrating Cantonese cuisine, Lingnan heritage, famous Guangzhou figures, scenic landmarks, and 2,200 years of open maritime trade.
-        </p>
-      </div>
-
-      <div class="footer-links">
-        <h4 data-i18n="footer.quickNavTitle">Explore</h4>
-        <ul>
-          <li><a href="#food" data-i18n="nav.food">Food</a></li>
-          <li><a href="#spots" data-i18n="nav.spots">Scenic Spots</a></li>
-          <li><a href="#history" data-i18n="nav.history">History</a></li>
-          <li><a href="#people" data-i18n="nav.people">Famous People</a></li>
-          <li><a href="#cards" data-i18n="nav.cards">City Cards</a></li>
-          <li><a href="#visit" data-i18n="nav.visit">How to Visit</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p data-i18n="footer.note">Lingnan Palette: Kapok Red · Manzhou Cobalt · Lingnan Jade · Amber Glass. Authentic photographs sourced from Wikimedia Commons under open licenses.</p>
-      <a href="#top" class="back-to-top" aria-label="Back to top" data-i18n="footer.backToTop">↑ Top</a>
-    </div>
+  <footer class="container atlas-footer">
+    <span data-atlas-i18n="footerLeft">World City Introduction · Bilingual Interactive China Showcase (English / 中文).</span>
+    <span data-atlas-i18n="footerRight">Click Guangzhou or Shenzhen on the map to explore.</span>
   </footer>
 
-  <!-- Unified Accessible Detail Modal (Food, Scenic Spots, Famous People, City Cards) -->
-  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle" hidden>
-    <div class="modal-dialog" role="document">
-      <div class="manzhou-accent-strip" aria-hidden="true">
-        <span class="mz-red"></span>
-        <span class="mz-amber"></span>
-        <span class="mz-cobalt"></span>
-        <span class="mz-jade"></span>
-      </div>
-      <button type="button" class="modal-close" id="detailModalClose" aria-label="Close details">&times;</button>
-      <div id="detailModalBody"></div>
-    </div>
-  </div>
-
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="china-map.js"></script>
 </body>
 </html>
