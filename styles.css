@@ -227,6 +227,28 @@ button, a {
   background: rgba(185, 43, 39, 0.09);
 }
 
+.back-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.38rem 0.82rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-warm);
+  background: var(--ivory-soft);
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.back-map-link:hover {
+  border-color: var(--kapok);
+  color: var(--kapok);
+  background: rgba(185, 43, 39, 0.06);
+}
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -558,6 +580,8 @@ button, a {
   color: #fffaf2;
   font-size: 0.83rem;
   font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
@@ -1732,4 +1756,7 @@ button, a {
   .spot-grid, .business-grid, .people-grid { grid-template-columns: 1fr; }
   .hero-stats { grid-template-columns: 1fr 1fr; padding: 1rem; }
   .stat-item { border-right: none; padding-right: 0; }
+  .brand-sub { display: none; }
+  .back-map-link { padding: 0.34rem 0.62rem; font-size: 0.76rem; }
+  .lang-btn { padding: 0.36rem 0.68rem; font-size: 0.78rem; white-space: nowrap; }
 }
